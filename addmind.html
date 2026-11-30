@@ -205,17 +205,10 @@ html,body{height:100%;font-family:'Calibri',Calibri,Candara,Geneva,Tahoma,sans-s
   <div class="sb-sec">Nightlife &amp; F&amp;B</div>
   <div class="sb-it" onclick="nav('clap',this)"><span class="sb-dot" style="background:#2471a3;"></span>CLAP</div>
   <div class="sb-it" onclick="nav('iris',this)"><span class="sb-dot" style="background:#7d3c98;"></span>Iris</div>
-  <div class="sb-it" onclick="nav('irism',this)"><span class="sb-dot" style="background:#a04000;"></span>Iris Marassi</div>
-  <div class="sb-it" onclick="nav('yamas',this)"><span class="sb-dot" style="background:#117a65;"></span>Yamas</div>
   <div class="sb-it" onclick="nav('mez',this)"><span class="sb-dot" style="background:#cb4335;"></span>La Mezcaleria</div>
   <div class="sb-it" onclick="nav('bdp',this)"><span class="sb-dot" style="background:#1a5276;"></span>BDP Beirut</div>
-  <div class="sb-it" onclick="nav('bdpb',this)"><span class="sb-dot" style="background:#0e6655;"></span>BDP Beach</div>
-  <div class="sb-sec">Events</div>
-  <div class="sb-it" onclick="nav('random',this)"><span class="sb-dot" style="background:#6d4c8c;"></span>Random Beirut</div>
   <div class="sb-sec">Wellness</div>
   <div class="sb-it" onclick="nav('gym',this)"><span class="sb-dot" style="background:#1e8449;"></span>For Gym</div>
-  <div class="sb-sec">Corporate</div>
-  <div class="sb-it" onclick="nav('hr',this)"><span class="sb-dot" style="background:#2e4057;"></span>Recruitment HR</div>
   <div class="sb-foot">Addmind Beirut · Meta Ads<br/>Updated: 15 Nov 2026</div>
 </aside>
 <div class="main">
@@ -242,14 +235,9 @@ html,body{height:100%;font-family:'Calibri',Calibri,Candara,Geneva,Tahoma,sans-s
 const V=[
   {id:'clap',   name:'CLAP',            c:'#2471a3'},
   {id:'iris',   name:'Iris',            c:'#7d3c98'},
-  {id:'irism',  name:'Iris Marassi',    c:'#a04000'},
-  {id:'yamas',  name:'Yamas',           c:'#117a65'},
   {id:'mez',    name:'La Mezcaleria',   c:'#cb4335'},
   {id:'bdp',    name:'BDP Beirut',      c:'#1a5276'},
-  {id:'bdpb',   name:'BDP Beach',       c:'#0e6655'},
   {id:'gym',    name:'For Gym',         c:'#1e8449'},
-  {id:'random', name:'Random Beirut',   c:'#6d4c8c'},
-  {id:'hr',     name:'Recruitment HR',  c:'#2e4057'},
 ];
 
 const WK=[
@@ -263,8 +251,6 @@ const WK=[
       {n:'Lifestyle – Nov 2026 (general) – WhatsApp',r:0,re:5614,im:8874,cl:28,sp:28.89,note:'11 conversations started (WhatsApp), a different result type that is not counted in Calls.'},
       {n:'Private Dining – Nov 2026 (general) – WhatsApp',r:0,re:1730,im:2765,cl:18,sp:15.84,note:'8 conversations started (WhatsApp), a different result type that is not counted in Calls. Lowest spend of the set this week.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:140,re:83138,im:169173,cl:485,sp:474.42,rt:'Conv. Started',ads:[
       {n:'Generic – Nov 2026 (general)',r:35,re:8703,im:16623,cl:110,sp:79.47,note:'Best Mez result this week.'},
       {n:'Wed – Ladies Night – Nov 2026 (general)',r:30,re:17366,im:33985,cl:132,sp:78.86},
@@ -276,12 +262,9 @@ const WK=[
       {n:'Dimanche au Port – Brunch – 21 Nov 2026 (general)',r:34,re:31376,im:70151,cl:105,sp:151.29,note:'Best BDP Beirut result this week. Highest BDP Beirut spend this week.'},
       {n:'Opening – 13 Nov 2026 (general)',r:22,re:23564,im:46621,cl:87,sp:99.99},
       {n:'Thursdays – Jeudi en Live – Nov 2026 (general)',r:13,re:14225,im:24946,cl:62,sp:61.48,note:'Lowest spend of the set this week.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:1010,re:51137,im:81530,cl:997,sp:90.43,rt:'Profile Visits',ads:[
       {n:'Generic – Nov 2026 (general)',r:521,re:22706,im:35790,cl:499,sp:51.86,note:'Best Gym profile-visit volume this week. Highest Gym spend this week.'},
       {n:'Classes – Nov 2026 (general)',r:489,re:28431,im:45740,cl:498,sp:38.57,note:'Lowest spend of the set this week.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 02–08 Nov 2026 ─────────────────────────────────
   {id:'w20261102',label:'02 – 08 Nov 2026',mk:'nov',v:{
@@ -297,8 +280,6 @@ const WK=[
       ai:{views:'157.6K',ig:'156,452',fb:'1,124',ci:'399',pv:'2.3K',fo:'154'},
       cr:"All three CLAP ad sets hold their rankings this week: Lifestyle and Rolling Maki stay Above average and Private Dining stays Average. Each ad set still runs a single creative. Calls fell to 16 from 20 last week while spend rose to $211.17 from $187.08, so cost per call went up to $13.20 from $9.35, with Rolling Maki the main driver at $99.33 for 6 calls. We propose adding at least one more visual per ad set (Lifestyle, Private Dining and Rolling Maki), keeping the hooks that are working, starting with Rolling Maki to bring its call cost back down and with Private Dining to move it up to Above average. A second creative gives Meta something to test against the first and keeps each activation fresh for its audience, which helps hold the rankings as the same visual is shown repeatedly. It also shows us which version drives more calls at a lower cost."},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:114,re:60755,im:128928,cl:515,sp:437.60,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Nov 2026 (general)',r:34,re:12802,im:27218,cl:185,sp:82.19,note:'Best Mez result this week. Highest Mez spend this week.'},
       {n:'Generic – Nov 2026 (general)',r:31,re:10927,im:19450,cl:107,sp:75.83},
@@ -327,7 +308,6 @@ const WK=[
           gen:[{g:'Female',re:4150,im:8700},{g:'Male',re:1910,im:3830},{g:'Uncategorised',re:76,im:157}]},
       ai:{views:'49.5K',ig:'49,074',fb:'474',ci:'682',pv:'1.8K',fo:'149'},
       cr:"BDP Beirut is active again this week with a single ad set, Dimanche au Port \u2013 Brunch, after almost no delivery last week ($9.85). It spent $48.20 for 11 conversations started, a cost of $4.38 per conversation, and its only ad, Brunch Ghost Video, ranks Above average, an improvement on the Below average ranking the Brunch ads carried last week. The ad set still runs a single visual, so we recommend adding at least one more, carrying text specific to the activation, so Meta can compare them and the brunch stays fresh for its audience. A second creative also helps protect the Above average ranking as the same visual is shown repeatedly. The Wed \u2013 Ladies Night, Thursdays and Weekend ad sets had no spend this week; when they resume we propose launching them with at least two visuals each."},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:1109,re:49722,im:75386,cl:1088,sp:86.72,rt:'Profile Visits',ads:[
       {n:'Generic – Nov 2026 (general)',r:614,re:22115,im:34593,cl:594,sp:49.69,note:'Best Gym profile-visit volume this week. Highest Gym spend this week.'},
       {n:'Classes – Nov 2026 (general)',r:495,re:27607,im:40793,cl:494,sp:37.03,note:'Lowest spend of the set this week.'}],
@@ -338,8 +318,6 @@ const WK=[
           gen:[{g:'Female',re:15400,im:25500},{g:'Male',re:27600,im:49400},{g:'Uncategorised',re:288,im:472}]},
       ai:{views:'95.3K',ig:'95,177',fb:'108',ci:'354',pv:'1.4K',fo:'144'},
       cr:"All three ads rank Above average this week. In the Generic ad set, which runs two visuals, Reel \u2013 19 Oct moved up from Average and Reel \u2013 26 Aug holds Above average. Classes runs a single visual, Reel \u2013 08 Oct, which recovered from Below average (bottom 35%) to Above average and delivered 495 profile visits at $0.07 each. Profile visits rose to 1,109 from 795 last week (Halloween excluded, as it is measured in WhatsApp conversations). Even with these rankings, we recommend adding at least one more visual to Classes, carrying text specific to the activation, so Meta can compare them and the ad set stays fresh for its audience. A second creative also helps protect the Above average ranking as the same visual is shown repeatedly. The Halloween and PT ad sets had no spend this week."},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 26 Oct – 01 Nov 2026 ─────────────────────────────────
   {id:'w20261026',label:'26 Oct – 01 Nov 2026',mk:'oct',v:{
@@ -355,8 +333,6 @@ const WK=[
       ai:{views:'149.3K',ig:'148,937',fb:'368',ci:'334',pv:'2.2K',fo:'97'},
       cr:"Lifestyle and Rolling Maki rank Above average this week, while Private Dining slipped from Above average to Average. Each ad set still runs a single creative. Cost per call rose to $9.35 from $8.26 last week, with Rolling Maki spend increasing to $102.79 for 10 calls. We propose adding at least one more visual per ad set (Lifestyle, Private Dining and Rolling Maki), keeping the hooks that are working, starting with Private Dining to win back the Above average ranking. A second creative gives Meta something to test against the first and keeps each activation fresh for its audience, which helps hold the rankings as the same visual is shown repeatedly. It also shows us which version drives more calls at a lower cost."},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:112,re:31282,im:56434,cl:416,sp:294.31,rt:'Conv. Started',ads:[
       {n:'Generic – Oct 2026 (general)',r:39,re:6176,im:12009,cl:90,sp:60.19,note:'Best Mez result this week. Highest Mez spend this week.'},
       {n:'Tuesdays – Oct 2026 (general)',r:18,re:5613,im:10509,cl:70,sp:49.78},
@@ -394,7 +370,6 @@ const WK=[
           gen:[{g:'Female',re:706,im:1100},{g:'Male',re:497,im:780},{g:'Uncategorised',re:15,im:19}]},
       ai:{views:'41.4K',ig:'40,859',fb:'560',ci:'752',pv:'1.8K',fo:'104'},
       cr:"BDP Beirut delivered very little this week: $9.85 was spent, down from $250.73 last week, and all four ad sets show 0 active ads in the export. With so little delivery most ads have no quality ranking, and the two that do (Ghost \u2013 16 June on Wed Ladies Night and Brunch Set Menu) rank Below average (bottom 35%). In recent weeks the ranked ads were Average or Above average. When the activations resume, we propose relaunching with at least two visuals per ad set, each carrying text specific to the activation (the night, the offer or the day), so Meta can compare them and each activation stays fresh for its audience. Thursdays ran a single visual this week and should get a second one."},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:795,re:37900,im:55672,cl:803,sp:95.09,rt:'Profile Visits',ads:[
       {n:'Generic – Oct 2026 (general)',r:596,re:24063,im:33526,cl:579,sp:44.60,note:'Best Gym profile-visit volume this week. Highest Gym spend this week.'},
       {n:'Classes – Oct 2026 (general)',r:199,re:10447,im:14159,cl:198,sp:11.61,note:'Lowest spend of the set this week.'},
@@ -408,8 +383,6 @@ const WK=[
           gen:[{g:'Female',re:15400,im:24400},{g:'Male',re:19100,im:31000},{g:'Uncategorised',re:181,im:287}]},
       ai:{views:'69.9K',ig:'69,631',fb:'304',ci:'373',pv:'1.2K',fo:'78'},
       cr:"The Generic ad set runs two visuals and both rank at or above Average this week: Reel \u2013 26 Aug is Above average and Reel \u2013 19 Oct has improved to Average, up from Below average last week. Classes runs a single visual, Reel \u2013 08 Oct, which dropped from Average to Below average (bottom 35%). We recommend adding at least one more visual to Classes, carrying text specific to the activation, so Meta can compare them and the ad set stays fresh for its audience. The Halloween ad set runs two visuals, both ranked Below average (bottom 35%), so new creatives with Halloween-specific text are worth testing. The PT ad set had no spend this week. Halloween is measured in WhatsApp conversations started (12 this week) rather than profile visits."},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 19–25 Oct 2026 ─────────────────────────────────
   {id:'w20261019',label:'19 – 25 Oct 2026',mk:'oct',v:{
@@ -425,8 +398,6 @@ const WK=[
       ai:{views:'143.9K',ig:'143,581',fb:'331',ci:'671',pv:'2K',fo:'105'},
       cr:"All three CLAP ads rank Above average this week, including the new Rolling Maki activation, but each ad set runs a single creative. To keep that score, we propose adding at least one more visual per ad set (Lifestyle, Private Dining and Rolling Maki), keeping the hooks that are working. A second creative gives Meta something to test against the first and keeps each activation fresh for its audience, which helps hold the Above average ranking as the same visual is shown repeatedly. It also shows us which version drives more calls at a lower cost."},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:126,re:42403,im:92822,cl:649,sp:424.73,rt:'Conv. Started',ads:[
       {n:'Generic – Oct 2026 (general)',r:43,re:8999,im:19210,cl:110,sp:86.68,note:'Best Mez result this week. Highest Mez spend this week.'},
       {n:'Wed – Ladies Night – Oct 2026 (general)',r:36,re:8205,im:15784,cl:216,sp:75.85},
@@ -460,7 +431,6 @@ const WK=[
           gen:[{g:'Female',re:10100,im:38300},{g:'Male',re:5390,im:18300},{g:'Uncategorised',re:168,im:591}]},
       ai:{views:'185.9K',ig:'183,993',fb:'1,860',ci:'1.7K',pv:'3.3K',fo:'199'},
       cr:"Bar du Port runs several visuals in most ad sets, and every ranked ad is Average or Above average this week. Several visuals per ad set let Meta compare them and give delivery to the stronger ones, which keeps each activation fresh and protects the ranking. The Thursdays ad set is the exception: it runs a single visual this week. We recommend adding at least one more visual there, carrying text specific to the activation, so it keeps its Average ranking. Ads shown as \u201c\u2014\u201d received very little delivery, so Meta had too little data to rank them."},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:2012,re:79590,im:120034,cl:2025,sp:144.75,rt:'Profile Visits',ads:[
       {n:'Generic – Oct 2026 (general)',r:996,re:39577,im:59493,cl:963,sp:62.14,note:'Best Gym profile-visit volume this week. Highest Gym spend this week.'},
       {n:'Classes – Oct 2026 (general)',r:514,re:20173,im:34278,cl:518,sp:24.93},
@@ -475,8 +445,6 @@ const WK=[
           gen:[{g:'Female',re:24700,im:42700},{g:'Male',re:48000,im:76700},{g:'Uncategorised',re:408,im:621}]},
       ai:{views:'136.3K',ig:'136,206',fb:'115',ci:'378',pv:'2.4K',fo:'33'},
       cr:"The Generic ad set runs two visuals, and Meta ranks them differently: Reel \u2013 26 Aug is Above average and Reel \u2013 19 Oct is Below average (bottom 35%). Running more than one visual lets Meta give delivery to the stronger one. PT, Classes and the new Halloween ad set each run a single visual: PT and Classes rank Average and Halloween ranks Below average (bottom 35%). We recommend adding at least one more visual to each of these ad sets, carrying text specific to the activation, so Meta can compare them, each ad set stays fresh for its audience, and the Average rankings hold. The Halloween ad set is also measured in WhatsApp conversations started (13 this week) rather than profile visits."},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 12–18 Oct 2026 ─────────────────────────────────
   {id:'w20261012',label:'12 – 18 Oct 2026',mk:'oct',v:{
@@ -490,8 +458,6 @@ const WK=[
       ai:{views:'106.7K',ig:'106,042',fb:'654',ci:'442',pv:'2.2K',fo:'99'},
       cr:"Both CLAP activations rank Above average this week, but each runs a single creative. The videos already carry all of the hooks the venue wanted to communicate, which is why they are earning strong quality rankings from Meta. Since each activation relies on one video, we propose adding at least one more visual per ad set, keeping the same hooks, so Meta has a second creative to test against the first and each activation stays fresh for its audience. This protects the current ranking as the audience sees the same video repeatedly, and shows us which version drives more calls at a lower cost."},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:113,re:41037,im:91196,cl:633,sp:416.82,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Oct 2026 (general)',r:34,re:7546,im:16514,cl:212,sp:73.38,note:'Best Mez result this week.'},
       {n:'Generic – Oct 2026 (general)',r:33,re:9369,im:20252,cl:124,sp:84.00,note:'Highest Mez spend this week.'},
@@ -529,7 +495,6 @@ const WK=[
           gen:[{g:'Female',re:19400,im:67800},{g:'Male',re:10700,im:32600},{g:'Uncategorised',re:211,im:857}]},
       ai:{views:'167.6K',ig:'166,871',fb:'763',ci:'646',pv:'3.2K',fo:'178'},
       cr:"Bar du Port runs several visuals in each ad set, and this is reflected in the quality rankings: every ranked ad is Average or Above average this week. Having more than one visual per ad set lets Meta compare them and give delivery to the stronger ones, which keeps each activation fresh for its audience and protects the ranking. Ads shown as \u201c\u2014\u201d received very little delivery this week, so Meta had too little data to rank them. We recommend keeping this multi-visual approach for every activation, and refreshing the visuals regularly so the scores hold."},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:3815,re:110490,im:154926,cl:3871,sp:145.47,rt:'Profile Visits',ads:[
       {n:'PT – Oct 2026 (general)',r:2188,re:48129,im:73778,cl:2258,sp:67.31,note:'Best Gym profile-visit volume this week. Highest Gym spend this week.'},
       {n:'Generic – Oct 2026 (general)',r:913,re:44655,im:55837,cl:911,sp:42.67},
@@ -541,8 +506,6 @@ const WK=[
           gen:[{g:'Female',re:26900,im:37700},{g:'Male',re:74800,im:116000},{g:'Uncategorised',re:613,im:925}]},
       ai:{views:'190.7K',ig:'190,601',fb:'121',ci:'415',pv:'4.5K',fo:'86'},
       cr:"All three For Gym ads rank Above average this week, but each ad set runs a single visual. To keep that score, we propose adding at least one more visual per ad set (PT, Generic and Classes), carrying text specific to that activation. A second creative gives Meta something to test against the first and keeps each ad set fresh for its audience, which helps hold the Above average ranking as the same visual is shown repeatedly. It also shows us which version drives more profile visits at a lower cost."},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 05–11 Oct 2026 ─────────────────────────────────
   {id:'w20261005',label:'05 – 11 Oct 2026',mk:'oct',v:{
@@ -556,8 +519,6 @@ const WK=[
           gen:[{g:'Female',re:5920,im:23300},{g:'Male',re:7030,im:28400},{g:'Uncategorised',re:105,im:403}]},
       ai:{views:'109.2K',ig:'108,883',fb:'327',ci:'679',pv:'2.5K',fo:'131'}},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:121,re:51958,im:101188,cl:685,sp:411.12,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Oct 2026 (general)',r:31,re:8609,im:16849,cl:223,sp:71.11,note:'Best Mez result this week. Highest conv. and click volume of the set.'},
       {n:'Generic – Oct 2026 (general)',r:25,re:8420,im:19081,cl:110,sp:69.09,note:'New Generic ad set launched this week with strong opening results.'},
@@ -602,7 +563,6 @@ const WK=[
       dm:{age:[{g:'18–24',re:7950,im:21200},{g:'25–34',re:9230,im:26100},{g:'35–44',re:5170,im:17300},{g:'45–54',re:2670,im:8160},{g:'55–64',re:866,im:2080},{g:'65+',re:348,im:663}],
           gen:[{g:'Female',re:17000,im:51600},{g:'Male',re:8970,im:23000},{g:'Uncategorised',re:256,im:908}]},
       ai:{views:'154.1K',ig:'153,182',fb:'950',ci:'917',pv:'3.2K',fo:'148'}},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:2249,re:79947,im:101192,cl:2339,sp:87.80,rt:'Profile Visits',ads:[
       {n:'Generic – Oct 2026 (general)',r:1623,re:65233,im:81731,cl:1719,sp:52.57,note:'Best Gym result this week. Generic leading reach and profile-visit volume.'},
       {n:'Classes – Oct 2026 (general)',r:626,re:14714,im:19461,cl:620,sp:35.23,note:'Consistent Classes performance.'}],
@@ -612,8 +572,6 @@ const WK=[
       dm:{age:[{g:'18–24',re:35400,im:47300},{g:'25–34',re:29600,im:37300},{g:'35–44',re:9390,im:12100},{g:'45–54',re:3460,im:4500},{g:'Uncategorised',re:3,im:3}],
           gen:[{g:'Female',re:26000,im:33500},{g:'Male',re:51300,im:67000},{g:'Uncategorised',re:428,im:594}]},
       ai:{views:'128.0K',ig:'127,791',fb:'174',ci:'550',pv:'2.7K',fo:'97'}},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 01–04 Oct 2026 ─────────────────────────────────
   {id:'w20261001',label:'01 – 04 Oct 2026',mk:'oct',v:{
@@ -624,8 +582,6 @@ const WK=[
       {n:"Reel - 10 Sept 2026",s:"Lifestyle – Oct 2026 (general) – Calls",q:"Below average – bottom 35% of ads",im:4292,r:0,sp:7.54,cl:33},
       {n:"Ghost - 06 Oct 2026",s:"Private Dining – Oct 2026 (general) – Calls",q:"Above average",im:7546,r:1,sp:14.45,cl:54}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:35,re:25603,im:43473,cl:176,sp:152.76,rt:'Conv. Started',ads:[
       {n:'Thursdays Offer – Oct 2026 (general)',r:10,re:6737,im:12325,cl:31,sp:35.00,note:'Best Mez result this week. Highest conv. volume of the set.'},
       {n:'Sun – Mehiko – Oct 2026 (general)',r:9,re:4783,im:9019,cl:63,sp:33.57,note:'Highest Mez click volume this week.'},
@@ -638,12 +594,9 @@ const WK=[
       {n:'Thursdays – Oct 2026 (general)',r:8,re:4098,im:7062,cl:32,sp:23.76,note:'Steady Thursday activation.'},
       {n:'Tuesdays – Oct 2026 (general)',r:7,re:5537,im:9069,cl:36,sp:34.59,note:'Consistent Tuesday performance.'},
       {n:'Weekend – Oct 2026 (general)',r:4,re:7158,im:12244,cl:15,sp:30.60,note:'Highest BDP Beirut reach this week, lower conv. rate.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:686,re:24956,im:30866,cl:686,sp:40.66,rt:'Profile Visits',ads:[
       {n:'Generic – Oct 2026 (general)',r:355,re:17629,im:22076,cl:351,sp:22.95,note:'Best Gym result this week. Generic leading reach and profile-visit volume.'},
       {n:'Classes – Oct 2026 (general)',r:331,re:7327,im:8790,cl:335,sp:17.71,note:'Consistent Classes performance opening October.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 28–30 Sep 2026 ─────────────────────────────────
   {id:'w20260928',label:'28 – 30 Sep 2026',mk:'sep',v:{
@@ -652,8 +605,6 @@ const WK=[
       {n:'Social Sundown – Sep 2026 (general) – Calls',r:8,re:13180,im:28751,cl:224,sp:49.00,note:'Best CLAP result this week. Sundown leading call volume.'},
       {n:'Private Dining – Sep 2026 (general) – Calls',r:4,re:6685,im:13281,cl:97,sp:30.95,note:'Steady Private Dining performance closing September.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:36,re:12069,im:18768,cl:95,sp:95.39,rt:'Conv. Started',ads:[
       {n:'Mez Night – Sep 2026 (general)',r:10,re:3314,im:4985,cl:22,sp:30.87,note:'Best Mez result this week. Highest spend and conv. volume of the set.'},
       {n:'Tuesdays – Sep 2026 (general)',r:9,re:2036,im:2894,cl:19,sp:15.03,note:'Consistent Tuesday activation closing September.'},
@@ -666,12 +617,9 @@ const WK=[
       {n:'Tuesdays – Sep 2026 (general)',r:4,re:4060,im:6918,cl:41,sp:20.80,note:'Highest BDP Beirut reach and click volume this week.'},
       {n:'Thursdays – Sep 2026 (general)',r:3,re:2232,im:3194,cl:15,sp:11.39,note:'Steady Thursday activation.'},
       {n:'Dimanche au Port – Brunch – Sep 2026 (general)',r:3,re:3163,im:4674,cl:26,sp:12.17,note:'Sunday brunch concept closing September.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:807,re:33318,im:42064,cl:795,sp:49.12,rt:'Profile Visits',ads:[
       {n:'Generic – Sep 2026 (general)',r:478,re:25499,im:32089,cl:465,sp:31.71,note:'Best Gym result this week. Generic leading reach and profile-visit volume.'},
       {n:'Classes – Sep 2026 (general)',r:329,re:7819,im:9975,cl:330,sp:17.41,note:'Consistent Classes performance closing September.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 21–27 Sep 2026 ─────────────────────────────────
   {id:'w20260921',label:'21 – 27 Sep 2026',mk:'sep',v:{
@@ -680,8 +628,6 @@ const WK=[
       {n:'Lifestyle – Sep 2026 (general) – Calls',r:5,re:19935,im:61541,cl:380,sp:92.65,note:'Highest CLAP spend, reach and impression volume this week.'},
       {n:'Private Dining – Sep 2026 (general) – Calls',r:4,re:9081,im:23570,cl:200,sp:48.93,note:'Steady Private Dining performance. CLAP now tracked by call placements instead of messaging.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:119,re:40853,im:77829,cl:365,sp:375.03,rt:'Conv. Started',ads:[
       {n:'Mez Night – Sep 2026 (general)',r:42,re:11263,im:21384,cl:92,sp:123.72,note:'Best Mez result this week. Highest spend and conv. volume of the set.'},
       {n:'Sun – Mehiko – Sep 2026 (general)',r:22,re:7822,im:15714,cl:106,sp:67.89,note:'Highest Mez click volume this week.'},
@@ -697,13 +643,10 @@ const WK=[
       {n:'Thursdays – Sep 2026 (general)',r:10,re:7284,im:12547,cl:46,sp:46.12,note:'Steady Thursday activation.'},
       {n:'Dimanche au Port – Brunch – Sep 2026 (general)',r:5,re:5463,im:10382,cl:57,sp:42.96,note:'Sunday brunch concept with steady results.'},
       {n:'Mondays – Sep 2026 (general)',r:0,re:305,im:439,cl:0,sp:2.43,note:'Minimal spend this week, no recorded conv. results.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:2323,re:79544,im:105132,cl:2329,sp:129.92,rt:'Profile Visits',ads:[
       {n:'Generic – Sep 2026 (general)',r:1018,re:43744,im:61414,cl:1022,sp:67.56,note:'Best Gym result this week. Generic leading reach and profile-visit volume.'},
       {n:'Classes – Sep 2026 (general)',r:883,re:23471,im:29830,cl:858,sp:47.69,note:'Consistent Classes performance.'},
       {n:'PT – Sep 2026 (general)',r:422,re:12329,im:13888,cl:449,sp:14.67,note:'Lowest spend of the set, steady profile-visit volume.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 14–20 Sep 2026 ─────────────────────────────────
   {id:'w20260914',label:'14 – 20 Sep 2026',mk:'sep',v:{
@@ -715,8 +658,6 @@ const WK=[
       {n:'Generic – Sep 2026 (general)',r:2,re:438,im:541,cl:2,sp:1.86,note:'Minimal spend this week — sharp drop from prior weeks.'},
       {n:'Sun – Sounds of Iris – 20 Sep 2026 (general)',r:1,re:250,im:286,cl:1,sp:0.85,note:'Minimal spend this week — sharp drop from prior weeks.'},
       {n:'Sunset – 19 Sep 2026 (general)',r:0,re:201,im:250,cl:1,sp:0.97,note:'Minimal spend this week — sharp drop from prior weeks.'}]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:111,re:38598,im:89476,cl:485,sp:415.38,rt:'Conv. Started',ads:[
       {n:'Mon – La Happy Hora – Sep 2026 (general)',r:8,re:6075,im:27631,cl:152,sp:97.17,note:'Highest Mez spend and impression volume this week, lower conv. rate.'},
       {n:'Wed – Ladies Night – Sep 2026 (general)',r:24,re:3796,im:5715,cl:64,sp:47.21,note:'Best Mez result this week. Highest conv. volume of the set.'},
@@ -731,13 +672,10 @@ const WK=[
       {n:'Wed – Ladies Night – Sep 2026 (general)',r:14,re:5584,im:8732,cl:111,sp:50.26,note:'Highest BDP Beirut click volume this week.'},
       {n:'Thursdays – Sep 2026 (general)',r:14,re:6653,im:11396,cl:59,sp:52.67,note:'Consistent Thursday activation.'},
       {n:'Dimanche au Port – Brunch – Sep 2026 (general)',r:9,re:4048,im:7696,cl:41,sp:52.51,note:'Sunday brunch concept with steady early results.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:2797,re:99293,im:129976,cl:2871,sp:129.12,rt:'Profile Visits',ads:[
       {n:'PT – Sep 2026 (general)',r:1510,re:38126,im:47469,cl:1571,sp:46.90,note:'Best Gym result this week. PT leading reach and profile-visit volume.'},
       {n:'Classes – Sep 2026 (general)',r:707,re:31950,im:43166,cl:716,sp:46.87,note:'Consistent Classes performance.'},
       {n:'Generic – Sep 2026 (general)',r:580,re:29217,im:39341,cl:584,sp:35.35,note:'Steady always-on generic performance.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 07–13 Sep 2026 ─────────────────────────────────
   {id:'w20260907',label:'07 – 13 Sep 2026',mk:'sep',v:{
@@ -752,8 +690,6 @@ const WK=[
       {n:'Sunset (general)',r:27,re:5847,im:17040,cl:60,sp:78.36,note:'Consistent Sunset performance tied to the 19 Sep event.'},
       {n:'Thu – Ladies Night x Rayan Woods (general)',r:10,re:6745,im:11994,cl:51,sp:64.69,note:'Moderate conv. volume ahead of the 17 Sep event date.'},
       {n:'Fridays (general)',r:6,re:747,im:1146,cl:8,sp:5.96,note:'Early-stage activation for the 18 Sep event, minimal spend so far.'}]},
-    irism:{r:0,pv:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:100,re:38722,im:80841,cl:354,sp:381.67,rt:'Conv. Started',ads:[
       {n:'Mon – La Happy Hora – Sep 2026 (general)',r:16,re:9853,im:22495,cl:74,sp:103.27,note:'Highest Mez spend this week. La Happy Hora leading reach and impressions.'},
       {n:'Sun – Mehiko – Sep 2026 (general)',r:28,re:10247,im:20853,cl:104,sp:73.74,note:'Best Mez result this week. Highest conv. and click volume of the set.'},
@@ -767,13 +703,10 @@ const WK=[
       {n:'Mondays – Sep 2026 (general)',r:16,re:16045,im:31521,cl:72,sp:86.68,note:'Second-highest BDP Beirut spend and reach this week.'},
       {n:'Sunset – Sep 2026 (general)',r:9,re:10787,im:18454,cl:76,sp:75.10,note:'High impression volume with moderate conv. rate.'},
       {n:'Thursdays – Sep 2026 (general)',r:9,re:8503,im:14458,cl:46,sp:51.14,note:'Lowest BDP Beirut spend this week, steady results.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:2873,re:92841,im:130763,cl:2961,sp:131.34,rt:'Profile Visits',ads:[
       {n:'PT – Sep 2026 (general)',r:1482,re:35270,im:48703,cl:1558,sp:46.68,note:'Best Gym result this week. PT leading reach and profile-visit volume.'},
       {n:'Classes – Sep 2026 (general)',r:736,re:31465,im:44111,cl:740,sp:48.66,note:'Highest Gym spend this week. Consistent Classes performance.'},
       {n:'Generic – Sep 2026 (general)',r:655,re:26106,im:37949,cl:663,sp:36.00,note:'Steady always-on generic performance.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 01–06 Sep 2026 ─────────────────────────────────
   {id:'w20260901',label:'01 – 06 Sep 2026',mk:'sep',v:{
@@ -789,10 +722,6 @@ const WK=[
       {n:'Sun – Sounds of Iris – 20 Sep 2026 (general)',r:11,re:4965,im:12612,cl:54,sp:61.78,note:'Early-stage activation for the 20 Sep Sounds of Iris event.'},
       {n:'Shimza – 03 Sep 2026 (general)',r:1859,re:49885,im:74275,cl:1859,sp:62.05,note:'Final push ahead of the 03 Sep Shimza event. Tracked by link clicks.'},
       {n:'Shimza – 03 Sep 2026 (retargeting)',r:724,re:14456,im:22937,cl:724,sp:26.69,note:'Retargeting closing out the Shimza campaign as the event date arrives.'}]},
-    irism:{r:0,pv:1999,re:113962,im:158189,cl:1983,sp:99.89,rt:'Profile Visits',ads:[
-      {n:'F&B Experience – Sep 2026 (Egypt)',r:0,pv:1062,re:67088,im:88897,cl:1067,sp:49.96,note:'Best Iris Marassi result this week. Highest reach and pv volume of the set.'},
-      {n:'Ambiance – Sep 2026 (Egypt)',r:0,pv:937,re:46874,im:69292,cl:916,sp:49.93,note:'Strong Egypt Ambiance performance opening September.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:100,re:28340,im:59342,cl:314,sp:320.34,rt:'Conv. Started',ads:[
       {n:'Tuesdays – Sep 2026 (general)',r:32,re:6005,im:11539,cl:48,sp:68.33,note:'Best Mez result this week. Highest conv. volume of the set.'},
       {n:'Wed – Ladies Night – Sep 2026 (general)',r:22,re:3674,im:5746,cl:43,sp:44.09,note:'Solid Ladies Night performance opening September.'},
@@ -806,13 +735,10 @@ const WK=[
       {n:'Dimanche au Port – Sep 2026 (general)',r:9,re:5571,im:9664,cl:60,sp:39.60,note:'Consistent Sunday concept, highest click volume per dollar.'},
       {n:'Thursdays – Sep 2026 (general)',r:9,re:5752,im:9481,cl:42,sp:38.61,note:'Steady Thursday activation.'},
       {n:'Tuesdays – Sep 2026 (general)',r:3,re:9287,im:20103,cl:50,sp:65.84,note:'Highest BDP Beirut impression volume this week, lower conv. rate.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:2512,re:82316,im:109333,cl:2558,sp:110.89,rt:'Profile Visits',ads:[
       {n:'PT – Sep 2026 (general)',r:1356,re:33590,im:44354,cl:1409,sp:42.15,note:'Best Gym result this week. PT leading pv volume opening September.'},
       {n:'Classes – Sep 2026 (general)',r:578,re:25788,im:34640,cl:578,sp:39.36,note:'Consistent Classes performance.'},
       {n:'Generic – Sep 2026 (general)',r:578,re:22938,im:30339,cl:571,sp:29.38,note:'Steady generic awareness performance.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 24–30 Aug 2026 ─────────────────────────────────
   {id:'w20260824',label:'24 – 30 Aug 2026',mk:'aug',v:{
@@ -829,12 +755,6 @@ const WK=[
       {n:'Sun – Sounds of Iris – Aug 2026 (general)',r:12,re:5479,im:11611,cl:40,sp:53.60,note:'Consistent Sunday activation.'},
       {n:'Shimza – 03 Sep 2026 (general)',r:2626,re:48659,im:86119,cl:2626,sp:88.19,note:'Continuing strong link-click performance ahead of the 03 Sep event.'},
       {n:'Shimza – 03 Sep 2026 (retargeting)',r:945,re:15075,im:27745,cl:945,sp:35.37,note:'Retargeting activation maintaining solid click volume.'}]},
-    irism:{r:0,pv:3030,re:100597,im:140639,cl:2660,sp:187.05,rt:'Profile Visits',ads:[
-      {n:'Generic – Aug 2026 (Egypt)',r:0,pv:814,re:24827,im:36173,cl:663,sp:54.52,note:'Highest Iris Marassi spend this week.'},
-      {n:'F&B Experience – Aug 2026 (Egypt)',r:0,pv:945,re:42699,im:58654,cl:943,sp:46.28,note:'Best Iris Marassi result this week. Highest reach and pv volume of the set.'},
-      {n:'Ambiance – Aug 2026 (Egypt)',r:0,pv:736,re:23281,im:32421,cl:645,sp:44.18,note:'Consistent Egypt Ambiance performance.'},
-      {n:'Ambiance – Aug 2026 (GCC)',r:0,pv:535,re:9790,im:13391,cl:409,sp:42.07,note:'Steady GCC Ambiance results.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:89,re:28823,im:58588,cl:342,sp:332.01,rt:'Conv. Started',ads:[
       {n:'Tuesdays – Aug 2026 (general)',r:22,re:5110,im:8982,cl:43,sp:61.72,note:'Best Mez result this week. Highest conv. volume of the set.'},
       {n:'Sun – Mehiko – Aug 2026 (general)',r:18,re:7578,im:14753,cl:121,sp:62.45,note:'Highest Mez click volume and reach this week.'},
@@ -849,18 +769,10 @@ const WK=[
       {n:'Wed – Ladies Night – Aug 2026 (general)',r:22,re:3878,im:6432,cl:51,sp:49.35,note:'Highest BDP Beirut conv. volume this week.'},
       {n:'Thursdays – Aug 2026 (general)',r:16,re:4900,im:8795,cl:44,sp:40.62,note:'Strong Thursday activation.'},
       {n:'Dimanche au Port – Aug 2026 (general)',r:10,re:4145,im:7514,cl:71,sp:40.21,note:'Consistent Sunday concept, highest click volume per dollar.'}]},
-    bdpb:{r:73,re:14452,im:34361,cl:198,sp:240.02,rt:'Conv. Started',ads:[
-      {n:'Generic – Aug 2026 (general)',r:19,re:3091,im:5183,cl:36,sp:40.56,note:'Best BDP Beach result this week. Generic leading conv. volume.'},
-      {n:'Mon – Dolce Far Niente – Aug 2026 (general)',r:14,re:2333,im:7276,cl:28,sp:56.21,note:'Highest BDP Beach spend this week.'},
-      {n:'Thu – Greek Night – Aug 2026 (general)',r:16,re:2709,im:4942,cl:34,sp:41.08,note:'Solid Greek Night performance.'},
-      {n:'Wed – Amazonia – Aug 2026 (general)',r:13,re:3511,im:10762,cl:62,sp:61.50,note:'Highest BDP Beach click volume and impression count this week.'},
-      {n:'Tue – Ete D\'Azure – Aug 2026 (general)',r:11,re:2808,im:6198,cl:38,sp:40.67,note:'Consistent Tuesday activation.'}]},
     gym:{r:2894,re:144790,im:208586,cl:2863,sp:202.28,rt:'Profile Visits',ads:[
       {n:'Classes – Aug 2026 (general)',r:1810,re:84935,im:127814,cl:1795,sp:130.66,note:'Best Gym result this week. Classes reactivated with exceptional pv volume — highest of the portfolio.'},
       {n:'PT – Aug 2026 (general)',r:606,re:37532,im:52514,cl:601,sp:40.99,note:'Solid PT performance with consistent reach.'},
       {n:'Generic – Aug 2026 (general)',r:478,re:22323,im:28258,cl:467,sp:30.63,note:'Steady generic awareness performance.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 17–23 Aug 2026 ─────────────────────────────────
   {id:'w20260817',label:'17 – 23 Aug 2026',mk:'aug',v:{
@@ -877,12 +789,6 @@ const WK=[
       {n:'Generic – Aug 2026 (general)',r:12,re:5491,im:14649,cl:45,sp:49.93,note:'Always-on generic maintaining baseline performance.'},
       {n:'Shimza – 03 Sep 2026 (general)',r:3577,re:49835,im:103809,cl:3577,sp:110.77,note:'Continuing strong performance for the 03 Sep event. Tracked by link clicks.'},
       {n:'Shimza – 03 Sep 2026 (retargeting)',r:874,re:14339,im:24696,cl:874,sp:30.49,note:'New retargeting activation launched for the Shimza event. Tracked by link clicks.'}]},
-    irism:{r:0,pv:3340,re:118088,im:173015,cl:2907,sp:217.35,rt:'Profile Visits',ads:[
-      {n:'Generic – Aug 2026 (Egypt)',r:0,pv:837,re:29299,im:45923,cl:667,sp:63.43,note:'Highest Iris Marassi spend and reach this week.'},
-      {n:'Ambiance – Aug 2026 (Egypt)',r:0,pv:775,re:25867,im:37229,cl:686,sp:50.09,note:'Strong Egypt Ambiance performance.'},
-      {n:'Ambiance – Aug 2026 (GCC)',r:0,pv:660,re:11594,im:17430,cl:527,sp:50.88,note:'Consistent GCC Ambiance results.'},
-      {n:'F&B Experience – Aug 2026 (Egypt)',r:0,pv:1068,re:51328,im:72433,cl:1027,sp:52.95,note:'Best Iris Marassi result this week. Highest reach and pv volume of the set.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:129,re:42618,im:82184,cl:422,sp:403.44,rt:'Conv. Started',ads:[
       {n:'Sun – Mehiko – Aug 2026 (general)',r:30,re:10847,im:20688,cl:135,sp:74.45,note:'Best Mez result this week. Highest click volume of the set.'},
       {n:'Thursdays Offer – Aug 2026 (general)',r:18,re:8091,im:15611,cl:70,sp:75.95,note:'Highest Mez spend this week.'},
@@ -897,17 +803,9 @@ const WK=[
       {n:'Mondays – Aug 2026 (general)',r:10,re:9069,im:17667,cl:93,sp:74.74,note:'Solid Monday performance with high reach.'},
       {n:'Tuesdays – Aug 2026 (general)',r:11,re:9724,im:22215,cl:67,sp:84.86,note:'Highest BDP reach and impression volume this week.'},
       {n:'Thursdays – Aug 2026 (general)',r:10,re:7882,im:14289,cl:59,sp:49.41,note:'Consistent Thursday activation.'}]},
-    bdpb:{r:81,re:22796,im:46311,cl:286,sp:286.83,rt:'Conv. Started',ads:[
-      {n:'Thu – Greek Night – Aug 2026 (general)',r:21,re:4569,im:7106,cl:75,sp:48.08,note:'Best BDP Beach result this week. Greek Night leading conv. volume.'},
-      {n:'Mon – Dolce Far Niente – Aug 2026 (general)',r:21,re:3690,im:8931,cl:49,sp:69.48,note:'Highest BDP Beach spend this week.'},
-      {n:'Generic – Aug 2026 (general)',r:20,re:4980,im:7706,cl:45,sp:50.40,note:'Consistent Generic performance.'},
-      {n:'Tue – Ete D\'Azure – Aug 2026 (general)',r:12,re:4472,im:9100,cl:55,sp:48.98,note:'Steady Tuesday activation.'},
-      {n:'Wed – Amazonia – Aug 2026 (general)',r:7,re:5085,im:13468,cl:62,sp:69.89,note:'Highest BDP Beach impression volume this week, lower conv. rate.'}]},
     gym:{r:1142,re:66921,im:90959,cl:1147,sp:82.67,rt:'Profile Visits',ads:[
       {n:'PT – Aug 2026 (general)',r:642,re:41918,im:58659,cl:642,sp:47.43,note:'Best Gym result this week. PT leading pv volume.'},
       {n:'Generic – Aug 2026 (general)',r:500,re:25003,im:32300,cl:505,sp:35.24,note:'Consistent generic awareness performance.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 10–16 Aug 2026 ─────────────────────────────────
   {id:'w20260810',label:'10 – 16 Aug 2026',mk:'aug',v:{
@@ -923,14 +821,6 @@ const WK=[
       {n:'Sunset – Aug 2026 (general)',r:28,re:7289,im:17287,cl:71,sp:68.35,note:'Solid Sunset performance week over week.'},
       {n:'Generic – Aug 2026 (general)',r:15,re:7323,im:17980,cl:59,sp:53.21,note:'Always-on generic maintaining steady baseline.'},
       {n:'Shimza – 03 Sep 2026 (general)',r:4933,re:42494,im:105386,cl:4933,sp:120.73,note:'New event activation for 03 Sep. Tracked by link clicks. Exceptional reach and click volume in first week — highest impression count in the Iris set.'}]},
-    irism:{r:0,pv:5893,re:206911,im:298222,cl:5252,sp:349.06,rt:'Profile Visits',ads:[
-      {n:'Sounds of Iris – Aug 2026 (Egypt)',r:0,pv:1475,re:66224,im:99192,cl:1379,sp:63.43,note:'Best Iris Marassi result this week. Highest reach and pv volume.'},
-      {n:'F&B Experience – Aug 2026 (Egypt)',r:0,pv:1144,re:49095,im:64467,cl:1112,sp:53.64,note:'F&B Experience gaining strong traction. Second-best pv volume.'},
-      {n:'Generic – Aug 2026 (Egypt)',r:0,pv:952,re:33038,im:48810,cl:808,sp:65.12,note:'Highest Iris Marassi spend this week. Strong Egypt generic performance.'},
-      {n:'Sounds of Iris – Aug 2026 (GCC)',r:0,pv:911,re:19629,im:28458,cl:749,sp:64.61,note:'Strong GCC Sounds of Iris with high click volume.'},
-      {n:'Ambiance – Aug 2026 (Egypt)',r:0,pv:811,re:27457,im:39567,cl:703,sp:51.80,note:'Consistent Ambiance Egypt performance.'},
-      {n:'Ambiance – Aug 2026 (GCC)',r:0,pv:600,re:11468,im:17728,cl:501,sp:50.46,note:'Steady GCC Ambiance performance.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:139,re:41341,im:84092,cl:460,sp:437.90,rt:'Conv. Started',ads:[
       {n:'Tuesdays – Aug 2026 (general)',r:35,re:7063,im:13537,cl:73,sp:84.44,note:'Best Mez result this week. Highest conv. and spend of the set.'},
       {n:'Sun – Mehiko – Aug 2026 (general)',r:30,re:9598,im:20001,cl:133,sp:79.41,note:'Highest Mez click volume this week. Strong Sunday activation.'},
@@ -945,17 +835,9 @@ const WK=[
       {n:'Dimanche au Port – Aug 2026 (general)',r:16,re:7149,im:13330,cl:69,sp:59.66,note:'Best BDP conv. result this week. Both versions merged.'},
       {n:'Wed – Ladies Night – Aug 2026 (general)',r:23,re:4910,im:9478,cl:70,sp:51.54,note:'Highest BDP click volume per spend. Both versions merged.'},
       {n:'Thursdays – Aug 2026 (general)',r:13,re:9121,im:19152,cl:67,sp:59.99,note:'Thursday activation with consistent results. Both versions merged.'}]},
-    bdpb:{r:125,re:25128,im:53240,cl:338,sp:313.74,rt:'Conv. Started',ads:[
-      {n:'Generic – Aug 2026 (general)',r:45,re:6018,im:9165,cl:73,sp:51.74,note:'Best BDP Beach result this week. Generic leading conv. volume.'},
-      {n:'Mon – Dolce Far Niente – Aug 2026 (general)',r:22,re:4303,im:10898,cl:56,sp:79.17,note:'Highest BDP Beach spend this week. Both versions merged.'},
-      {n:'Wed – Amazonia – Aug 2026 (general)',r:22,re:5420,im:16173,cl:84,sp:79.47,note:'Consistent midweek performance with high impression volume.'},
-      {n:'Thu – Greek Night – Aug 2026 (general)',r:19,re:4457,im:7258,cl:65,sp:52.85,note:'Greek Night with solid results.'},
-      {n:'Tue – Ete D\'Azure – Aug 2026 (general)',r:17,re:4930,im:9746,cl:60,sp:50.51,note:'Consistent Tuesday performance.'}]},
     gym:{r:1306,re:61557,im:87001,cl:1308,sp:86.45,rt:'Profile Visits',ads:[
       {n:'PT – Aug 2026 (general)',r:679,re:40857,im:58586,cl:697,sp:49.37,note:'Best Gym result this week. PT with highest reach and pv volume.'},
       {n:'Generic – Aug 2026 (general)',r:627,re:20700,im:28415,cl:611,sp:37.08,note:'Consistent generic awareness performance.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 03–09 Aug 2026 ─────────────────────────────────
   {id:'w20260803',label:'03 – 09 Aug 2026',mk:'aug',v:{
@@ -970,14 +852,6 @@ const WK=[
       {n:'Thu – Ladies Night x Rayan Woods – Aug 2026 (general)',r:34,re:8556,im:17374,cl:83,sp:78.73,note:'Highest Iris spend this week. Good reach and conv.'},
       {n:'Sat – Iris Experience – Aug 2026 (general)',r:23,re:6505,im:11479,cl:61,sp:67.79,note:'Solid Saturday experience results.'},
       {n:'Generic – Aug 2026 (general)',r:20,re:6308,im:14201,cl:65,sp:55.06,note:'Consistent always-on generic performance.'}]},
-    irism:{r:0,pv:3908,re:117476,im:171116,cl:3305,sp:242.62,rt:'Profile Visits',ads:[
-      {n:'Generic – Aug 2026 (Egypt)',r:0,pv:927,re:30512,im:47837,cl:793,sp:64.50,note:'Best Iris Marassi result this week. Generic Egypt driving top profile-visit and click volume.'},
-      {n:'Ambiance – Aug 2026 (Egypt)',r:0,pv:872,re:26031,im:40265,cl:735,sp:52.61,note:'Highest Iris Marassi reach this week. Strong Egypt Ambiance performance.'},
-      {n:'Ambiance – Aug 2026 (GCC)',r:0,pv:807,re:13402,im:20989,cl:647,sp:54.32,note:'Solid GCC Ambiance with consistent click volume.'},
-      {n:'F&B Experience – Aug 2026 (Egypt)',r:0,pv:483,re:18852,im:25242,cl:416,sp:28.44,note:'F&B Experience gaining traction in second week.'},
-      {n:'Sounds of Iris – Aug 2026 (Egypt)',r:0,pv:471,re:21692,im:27931,cl:423,sp:20.73,note:'Egypt Sounds of Iris maintaining good reach at efficient spend.'},
-      {n:'Sounds of Iris – Aug 2026 (GCC)',r:0,pv:348,re:6987,im:8852,cl:291,sp:22.02,note:'GCC Sounds of Iris with steady performance.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:141,re:38459,im:77054,cl:488,sp:390.91,rt:'Conv. Started',ads:[
       {n:'Sun – Mehiko – Aug 2026 (general)',r:29,re:8690,im:18736,cl:169,sp:70.67,note:'Highest Mez click volume this week. Strong Sunday activation.'},
       {n:'Tuesdays – Aug 2026 (general)',r:31,re:6477,im:12030,cl:61,sp:72.58,note:'Second-best Mez result. Tuesday performing consistently.'},
@@ -992,17 +866,9 @@ const WK=[
       {n:'Wed – Ladies Night – Aug 2026 (general)',r:9,re:3386,im:6770,cl:74,sp:43.19,note:'Ladies Night with highest BDP click volume per spend.'},
       {n:'Dimanche au Port – Aug 2026 (general)',r:9,re:3533,im:6957,cl:56,sp:41.89,note:'Steady Sunday concept performance.'},
       {n:'Thursdays – Aug 2026 (general)',r:3,re:4891,im:10434,cl:42,sp:41.57,note:'Thursday activation with consistent results.'}]},
-    bdpb:{r:125,re:23019,im:52248,cl:377,sp:296.64,rt:'Conv. Started',ads:[
-      {n:'Generic – Aug 2026 (general)',r:43,re:5573,im:8435,cl:72,sp:48.10,note:'Best BDP Beach result this week. Generic leading conv. volume.'},
-      {n:'Thu – Greek Night – Aug 2026 (general)',r:29,re:4873,im:7865,cl:65,sp:48.58,note:'Strong Greek Night performance in second week.'},
-      {n:'Tue – Ete D\'Azure – Aug 2026 (general)',r:27,re:4663,im:9995,cl:98,sp:49.65,note:'Highest BDP Beach click volume this week.'},
-      {n:'Mon – Dolce Far Niente – Aug 2026 (general)',r:12,re:3514,im:11347,cl:48,sp:76.80,note:'Highest BDP Beach spend this week.'},
-      {n:'Wed – Amazonia – Aug 2026 (general)',r:14,re:4396,im:14606,cl:94,sp:73.51,note:'Consistent midweek performance with high impression volume.'}]},
     gym:{r:1216,re:50251,im:72640,cl:1187,sp:80.19,rt:'Profile Visits',ads:[
       {n:'PT – Aug 2026 (general)',r:597,re:34074,im:48915,cl:610,sp:45.42,note:'Best Gym result this week. PT with highest reach and profile-visit volume.'},
       {n:'Generic – Aug 2026 (general)',r:619,re:16177,im:23725,cl:577,sp:34.77,note:'Consistent generic awareness performance.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 01–02 Aug 2026 ─────────────────────────────────
   {id:'w20260801',label:'01 – 02 Aug 2026',mk:'aug',v:{
@@ -1014,21 +880,11 @@ const WK=[
       {n:'Sat – Iris Experience – Aug 2026 (general)',r:11,re:2396,im:3465,cl:20,sp:22.34,note:'Iris Experience opening 2-day performance.'},
       {n:'Sunset – Aug 2026 (general)',r:11,re:3263,im:5714,cl:35,sp:22.20,note:'Sunset opening days for August.'},
       {n:'Generic – Aug 2026 (general)',r:9,re:1691,im:3754,cl:26,sp:18.09,note:'Always-on generic opening August.'}]},
-    irism:{r:0,pv:1109,re:36996,im:49150,cl:909,sp:78.52,rt:'Profile Visits',ads:[
-      {n:'Sounds of Iris – Aug 2026 (Egypt)',r:0,pv:283,re:11745,im:15672,cl:227,sp:15.07,note:'Egypt Sounds of Iris opening 2 days.'},
-      {n:'Generic – Aug 2026 (Egypt)',r:0,pv:202,re:8691,im:11467,cl:169,sp:18.90,note:'Generic Egypt opening August with solid results.'},
-      {n:'Ambiance – Aug 2026 (Egypt)',r:0,pv:200,re:7795,im:10547,cl:178,sp:14.44,note:'Ambiance Egypt opening performance.'},
-      {n:'Sounds of Iris – Aug 2026 (GCC)',r:0,pv:225,re:4185,im:5795,cl:169,sp:15.04,note:'GCC Sounds of Iris opening days.'},
-      {n:'Ambiance – Aug 2026 (GCC)',r:0,pv:199,re:4580,im:5669,cl:166,sp:15.07,note:'GCC Ambiance opening August.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:8,re:2055,im:4013,cl:14,sp:18.10,rt:'Conv. Started',ads:[
       {n:'Mon – La Happy Hora – Aug 2026 (general)',r:8,re:2055,im:4013,cl:14,sp:18.10,note:'La Happy Hora opening the month on Monday — only active ad these 2 days.'}]},
     bdp:{r:8,re:1073,im:1546,cl:13,sp:9.09,rt:'Conv. Started',ads:[
       {n:'Signature Night – Aug 2026 (RTG)',r:8,re:1073,im:1546,cl:13,sp:9.09,note:'Signature Night RTG tail spend — only active ad these opening 2 days.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 27–31 Jul 2026 ─────────────────────────────────
   {id:'w20260727',label:'27 – 31 Jul 2026',mk:'jul',v:{
@@ -1049,15 +905,6 @@ const WK=[
       {n:'Sat – Iris Experience – Aug 2026 (general)',r:2,re:4030,im:4544,cl:13,sp:12.91,note:'August Iris Experience launched ahead of month start.'},
       {n:'Fridays – Aug 2026 (general)',r:2,re:751,im:1054,cl:5,sp:5.52,note:'August Fridays launched ahead of month start.'},
       {n:'Sun – Sounds of Iris – Aug 2026 (general)',r:0,re:1493,im:1574,cl:11,sp:4.53,note:'August Sounds of Iris launched ahead of month start.'}]},
-    irism:{r:0,pv:2068,re:95318,im:135665,cl:1857,sp:152.95,rt:'Profile Visits',ads:[
-      {n:'Sounds of Iris – 01 Aug 2026 (Egypt)',r:0,pv:954,re:60059,im:87237,cl:904,sp:50.48,note:'August opening activation targeting Egypt. Highest reach of the set.'},
-      {n:'Sounds of Iris – 01 Aug 2026 (GCC)',r:0,pv:349,re:9256,im:15223,cl:308,sp:45.47,note:'August opening activation targeting GCC audience.'},
-      {n:'Ambiance – Aug 2026 (GCC)',r:0,pv:233,re:5469,im:6963,cl:203,sp:20.00,note:'New Ambiance concept launched for August, GCC audience.'},
-      {n:'Ambiance – Aug 2026 (Egypt)',r:0,pv:301,re:10947,im:14784,cl:267,sp:19.72,note:'New Ambiance concept launched for August, Egypt audience.'},
-      {n:'Generic – Aug 2026 (Egypt)',r:0,pv:142,re:6452,im:7910,cl:103,sp:11.98,note:'August generic awareness targeting Egypt audience.'},
-      {n:'Sounds of Iris – Aug 2026 (GCC)',r:0,pv:55,re:1086,im:1250,cl:44,sp:2.84,note:'Early-stage August Sounds of Iris, GCC audience.'},
-      {n:'Sounds of Iris – Aug 2026 (Egypt)',r:0,pv:34,re:2049,im:2298,cl:28,sp:2.46,note:'Early-stage August Sounds of Iris, Egypt audience.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:61,re:12424,im:22871,cl:130,sp:121.70,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Jul 2026 (general)',r:1,re:1227,im:1659,cl:9,sp:11.47,note:'Closing spend on Ladies Night for July.'},
       {n:'Sunset – Jul 2026 (general)',r:19,re:2665,im:4608,cl:24,sp:27.06,note:'Solid close to the July Sunset activation.'},
@@ -1071,17 +918,9 @@ const WK=[
       {n:'Dimanche au Port – Jul 2026 (general)',r:11,re:1998,im:3294,cl:26,sp:19.23,note:'Steady Sunday concept close for July.'},
       {n:'Sunset – Jul 2026 (general)',r:6,re:5107,im:14418,cl:62,sp:57.95,note:'Highest BDP spend this period. Good impression volume.'},
       {n:'Signature Night – Jul 2026 (RTG)',r:21,re:4796,im:8059,cl:55,sp:63.52,note:'Best BDP result this period. Retargeting closing July well.'}]},
-    bdpb:{r:100,re:17321,im:33594,cl:230,sp:210.03,rt:'Conv. Started',ads:[
-      {n:'Mon – Dolce Far Niente – Jul 2026 (general)',r:13,re:1808,im:4992,cl:28,sp:42.22,note:'Consistent Monday close for July.'},
-      {n:'Wed – Amazonia – Jul 2026 (general)',r:9,re:2886,im:6653,cl:39,sp:39.25,note:'Closing midweek spend for July.'},
-      {n:'Tue – Ete D\'Azure – Jul 2026 (general)',r:23,re:4584,im:9089,cl:63,sp:43.10,note:'Strong Tuesday close. Second-best BDP Beach result this period.'},
-      {n:'Generic – Jul 2026 (general)',r:28,re:3993,im:6574,cl:48,sp:43.40,note:'Best BDP Beach result this period. Generic closing July well.'},
-      {n:'Thu – Greek Night – Jul 2026 (general)',r:27,re:4050,im:6286,cl:52,sp:42.06,note:'Consistent Greek Night close to July.'}]},
     gym:{r:833,re:37989,im:51531,cl:826,sp:56.91,rt:'Profile Visits',ads:[
       {n:'Generic – Jul 2026 (general)',r:410,re:11771,im:16509,cl:394,sp:24.15,note:'Steady generic close to July.'},
       {n:'PT – Jul 2026 (general)',r:423,re:26218,im:35022,cl:432,sp:32.76,note:'Best Gym result this period. PT closing July with highest reach.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 20–26 Jul 2026 ─────────────────────────────────
   {id:'w20260720',label:'20 – 26 Jul 2026',mk:'jul',v:{
@@ -1096,10 +935,6 @@ const WK=[
       {n:'Thu – Ladies Night x Rayan Woods – Jul 2026 (general)',r:37,re:11464,im:25532,cl:130,sp:111.83,note:'Joint-highest spend. Consistent conv. performance.'},
       {n:'Sat – Iris Experience – Jul 2026 (general)',r:47,re:18618,im:37631,cl:142,sp:144.21,note:'Highest Iris spend and reach this week. Strong Saturday rebound after last week\'s pause.'},
       {n:'Generic – Jul 2026 (general)',r:32,re:12921,im:28485,cl:93,sp:105.31,note:'Solid always-on performance with good impression volume.'}]},
-    irism:{r:0,pv:4645,re:81619,im:125697,cl:4201,sp:184.78,rt:'Profile Visits',ads:[
-      {n:'Sounds of Iris – 25 Jul 2026 (GCC)',r:0,pv:2598,re:35822,im:49871,cl:2482,sp:93.09,note:'Final push ahead of the 25 Jul event. Strong GCC click volume.'},
-      {n:'Sounds of Iris – 25 Jul 2026 (Egypt)',r:0,pv:2047,re:45797,im:75826,cl:1719,sp:91.69,note:'Highest Iris Marassi reach this week. Egypt audience well activated ahead of 25 Jul.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:119,re:29585,im:60283,cl:349,sp:327.36,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Jul 2026 (general)',r:26,re:4804,im:7861,cl:57,sp:50.55,note:'Consistent Ladies Night performance.'},
       {n:'Sunset – Jul 2026 (general)',r:33,re:7410,im:15858,cl:79,sp:94.03,note:'Second-best Mez result this week.'},
@@ -1112,17 +947,9 @@ const WK=[
       {n:'Dimanche au Port – Jul 2026 (general)',r:10,re:4340,im:7441,cl:25,sp:39.94,note:'Steady Sunday concept performance.'},
       {n:'Sunset – Jul 2026 (general)',r:9,re:9433,im:23574,cl:170,sp:84.68,note:'Highest BDP reach and click volume this week.'},
       {n:'Signature Night – Jul 2026 (RTG)',r:32,re:8815,im:14932,cl:72,sp:91.81,note:'Best BDP result this week. Highest conv. of the set.'}]},
-    bdpb:{r:161,re:29008,im:57236,cl:402,sp:356.70,rt:'Conv. Started',ads:[
-      {n:'Mon – Dolce Far Niente – Jul 2026 (general)',r:23,re:5044,im:9853,cl:67,sp:70.36,note:'Strong Monday performance, second-best conv. of the set.'},
-      {n:'Wed – Amazonia – Jul 2026 (general)',r:15,re:3782,im:9547,cl:68,sp:68.71,note:'Consistent midweek results.'},
-      {n:'Tue – Ete D\'Azure – Jul 2026 (general)',r:38,re:6293,im:14287,cl:93,sp:69.95,note:'Strong Tuesday activation with high conv. volume.'},
-      {n:'Generic – Jul 2026 (general)',r:49,re:6677,im:11092,cl:73,sp:72.75,note:'Best BDP Beach result this week. Generic maintaining top conv. position.'},
-      {n:'Thu – Greek Night – Jul 2026 (general)',r:36,re:7212,im:12457,cl:101,sp:74.93,note:'Highest click volume and spend of the BDP Beach set.'}]},
     gym:{r:1266,re:57050,im:83283,cl:1234,sp:86.51,rt:'Profile Visits',ads:[
       {n:'Generic – Jul 2026 (general)',r:579,re:18751,im:28091,cl:553,sp:37.22,note:'Consistent generic awareness performance.'},
       {n:'PT – Jul 2026 (general)',r:687,re:38299,im:55192,cl:681,sp:49.29,note:'Best Gym result this week. Highest reach and profile-visit volume.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 13–19 Jul 2026 ─────────────────────────────────
   {id:'w20260713',label:'13 – 19 Jul 2026',mk:'jul',v:{
@@ -1138,13 +965,6 @@ const WK=[
       {n:'Sat – Iris Experience – Jul 2026 (general)',r:0,re:1569,im:1758,cl:2,sp:3.23,note:'Minimal activity — no conv. tracked this week.'},
       {n:'Sat – Silver Fox – 18 Jul 2026 (general)',r:13,re:6544,im:12075,cl:52,sp:40.70,note:'Event activation for 18 Jul performing well in final days.'},
       {n:'Generic – Jul 2026 (general)',r:11,re:7240,im:16387,cl:58,sp:79.92,note:'Always-on generic reactivated this week with solid results.'}]},
-    irism:{r:0,pv:5692,re:101619,im:152671,cl:5290,sp:227.22,rt:'Profile Visits',ads:[
-      {n:'Awareness – 18 Jul 2026 (GCC)',r:0,pv:1114,re:16440,im:23836,cl:1020,sp:56.30,note:'GCC audience closing out the 18 Jul awareness phase.'},
-      {n:'Awareness – 18 Jul 2026 (Egypt)',r:0,pv:1056,re:24486,im:41291,cl:914,sp:55.82,note:'Egypt audience closing out the 18 Jul awareness phase.'},
-      {n:'Sounds of Iris – 25 Jul 2026 (GCC)',r:0,pv:2194,re:26955,im:36438,cl:2145,sp:56.86,note:'New GCC activation for the 25 Jul Sounds of Iris event. Strong click volume.'},
-      {n:'Sounds of Iris – 25 Jul 2026 (Egypt)',r:0,pv:1328,re:33738,im:51106,cl:1211,sp:58.24,note:'New Egypt activation for 25 Jul. Highest reach of the Iris Marassi set this week.'}]},
-    yamas:{r:29,re:16645,im:52659,cl:141,sp:128.71,rt:'Conv. Started',ads:[
-      {n:'Saturdays – Jul 2026 (general)',r:29,re:16645,im:52659,cl:141,sp:128.71,note:'Strong Saturday result — best Yamas performance since June.'}]},
     mez:{r:116,re:47572,im:90226,cl:467,sp:450.83,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Jul 2026 (general)',r:24,re:4709,im:7538,cl:58,sp:52.45,note:'Consistent Ladies Night performance.'},
       {n:'Thursdays Offer – Jul 2026 (general)',r:17,re:13195,im:21959,cl:89,sp:109.38,note:'Highest Mez spend and reach this week.'},
@@ -1158,19 +978,9 @@ const WK=[
       {n:'Dimanche au Port – Jul 2026 (general)',r:14,re:5600,im:10136,cl:106,sp:41.31,note:'Best BDP click volume per spend this week.'},
       {n:'Sunset – Jul 2026 (general)',r:7,re:8670,im:20232,cl:96,sp:96.41,note:'Highest BDP spend this week with high impression volume.'},
       {n:'Signature Night – Jul 2026 (RTG)',r:16,re:7306,im:12904,cl:70,sp:73.90,note:'Retargeting continuing with steady conv. volume.'}]},
-    bdpb:{r:137,re:35018,im:66231,cl:425,sp:424.47,rt:'Conv. Started',ads:[
-      {n:'Night Dinners – Jul 2026 (general)',r:6,re:3331,im:6643,cl:26,sp:41.67,note:'Consistent Night Dinners performance.'},
-      {n:'Mon – Dolce Far Niente – Jul 2026 (general)',r:17,re:3982,im:8197,cl:63,sp:74.61,note:'Improved conv. this week for the Monday activation.'},
-      {n:'Wed – Amazonia – Jul 2026 (general)',r:13,re:4834,im:11354,cl:60,sp:77.18,note:'Steady midweek results.'},
-      {n:'Tue – Ete D\'Azure – Jul 2026 (general)',r:21,re:7846,im:15370,cl:101,sp:78.01,note:'Strong Tuesday performance with high click volume.'},
-      {n:'Generic – Jul 2026 (general)',r:42,re:7290,im:12140,cl:84,sp:76.76,note:'Best BDP Beach result this week. Generic driving highest conv. volume.'},
-      {n:'Thu – Greek Night – Jul 2026 (general)',r:38,re:7735,im:12527,cl:91,sp:76.24,note:'Second-best BDP Beach result. Greek Night performing strongly.'}]},
     gym:{r:1423,re:62155,im:86101,cl:1416,sp:87.56,rt:'Profile Visits',ads:[
       {n:'Generic – Jul 2026 (general)',r:690,re:22923,im:30234,cl:674,sp:37.58,note:'Strong generic awareness performance.'},
       {n:'PT – Jul 2026 (general)',r:733,re:39232,im:55867,cl:742,sp:49.98,note:'Best Gym result this week. Highest reach and profile-visit volume.'}]},
-    random:{r:381,re:22467,im:60143,cl:600,sp:341.24,rt:'Conv. Started',ads:[
-      {n:'World Cup Final – 19 Jul 2026',r:381,re:22467,im:60143,cl:600,sp:341.24,note:'Event campaign for the 19 Jul World Cup Final. Significant spend and strong conv. volume.'}]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 06–12 Jul 2026 ─────────────────────────────────
   {id:'w20260706',label:'06 – 12 Jul 2026',mk:'jul',v:{
@@ -1186,13 +996,6 @@ const WK=[
       {n:'Thu – Ladies Night x Rayan Woods – Jul 2026 (general)',r:23,re:10810,im:20943,cl:109,sp:88.88,note:'Highest Iris click volume this week. Combined event concept performing well.'},
       {n:'Sat – Iris Experience – Jul 2026 (general)',r:29,re:8582,im:18450,cl:75,sp:71.63,note:'Strong Saturday experience results, second-best conv. of the set.'},
       {n:'Sat – Silver Fox – 18 Jul 2026 (general)',r:10,re:3463,im:7405,cl:34,sp:40.62,note:'Event activation building reach ahead of 18 Jul.'}]},
-    irism:{r:0,pv:2118,re:39412,im:62816,cl:1841,sp:96.31,rt:'Profile Visits',ads:[
-      {n:'Opening – 25 Jul 2026 (Egypt)',r:0,pv:99,re:5749,im:6193,cl:94,sp:5.20,note:'Opening awareness targeting Egypt audience. Early-stage, still building reach.'},
-      {n:'Opening – 25 Jul 2026 (GCC)',r:0,pv:46,re:1524,im:1591,cl:42,sp:3.44,note:'Opening awareness targeting GCC audience. Modest early reach.'},
-      {n:'Awareness – 18 Jul 2026 (GCC)',r:0,pv:974,re:12539,im:19284,cl:919,sp:43.66,note:'Strongest GCC reach this week. High click volume relative to spend.'},
-      {n:'Awareness – 18 Jul 2026 (Egypt)',r:0,pv:999,re:19600,im:35748,cl:786,sp:44.01,note:'Highest reach of the Iris Marassi set this week. Strong Egypt audience engagement.'}]},
-    yamas:{r:1,re:67,im:72,cl:2,sp:0.28,rt:'Conv. Started',ads:[
-      {n:'Saturdays – Jul 2026 (general)',r:1,re:67,im:72,cl:2,sp:0.28,note:'Negligible spend this week — minimal activity on the Saturday concept.'}]},
     mez:{r:100,re:39952,im:85939,cl:408,sp:414.67,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Jul 2026 (general)',r:19,re:3248,im:5481,cl:50,sp:40.39,note:'Consistent Ladies Night performance into second week of July.'},
       {n:'Thursdays Offer – Jul 2026 (general)',r:33,re:14152,im:36429,cl:135,sp:168.62,note:'Best Mez result this week. Highest reach, spend and conv. of the set.'},
@@ -1206,20 +1009,10 @@ const WK=[
       {n:'Dimanche au Port – Jul 2026 (general)',r:9,re:3495,im:5934,cl:25,sp:30.24,note:'New Sunday concept with consistent early results.'},
       {n:'Sunset – Jul 2026 (general)',r:8,re:4751,im:9189,cl:29,sp:60.73,note:'Sunset performing at moderate volume this week.'},
       {n:'Signature Night – Jul 2026 (RTG)',r:12,re:6086,im:11581,cl:90,sp:61.65,note:'Retargeting activation with steady conv. volume.'}]},
-    bdpb:{r:95,re:24822,im:50021,cl:303,sp:355.17,rt:'Conv. Started',ads:[
-      {n:'Night Dinners – Jul 2026 (general)',r:13,re:3191,im:8573,cl:23,sp:59.21,note:'Consistent Night Dinners performance into second week.'},
-      {n:'Mon – Dolce Far Niente – Jul 2026 (general)',r:8,re:2484,im:5453,cl:29,sp:61.27,note:'Steady Monday activation with moderate results.'},
-      {n:'Wed – Amazonia – Jul 2026 (general)',r:13,re:3396,im:7398,cl:58,sp:60.76,note:'Consistent midweek results week over week.'},
-      {n:'Tue – Ete D\'Azure – Jul 2026 (general)',r:15,re:5077,im:9690,cl:63,sp:58.00,note:'Steady Tuesday performance.'},
-      {n:'Generic – Jul 2026 (general)',r:29,re:6299,im:10888,cl:74,sp:58.21,note:'Best BDP Beach result this week. Generic now tracked as Conv. Started.'},
-      {n:'Thu – Greek Night – Jul 2026 (general)',r:17,re:4375,im:8019,cl:56,sp:57.72,note:'Solid second week for the new Thursday Greek Night concept.'}]},
     gym:{r:1061,re:44221,im:61631,cl:1041,sp:66.07,rt:'Profile Visits',ads:[
       {n:'Classes – Jul 2026 (general)',r:26,re:942,im:985,cl:23,sp:1.36,note:'Very low spend this week on the Classes activation.'},
       {n:'Generic – Jul 2026 (general)',r:533,re:14526,im:19890,cl:517,sp:27.87,note:'Strong generic awareness with high profile-visit volume.'},
       {n:'PT – Jul 2026 (general)',r:502,re:28753,im:40756,cl:501,sp:36.84,note:'Highest Gym reach this week. PT driving strong profile-visit volume.'}]},
-    random:{r:16,re:5724,im:11322,cl:55,sp:57.61,rt:'Conv. Started',ads:[
-      {n:'World Cup Final – 19 Jul 2026',r:16,re:5724,im:11322,cl:55,sp:57.61,note:'First activation for Random Beirut. Event-based campaign for the 19 Jul World Cup Final.'}]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 01–05 Jul 2026 ─────────────────────────────────
   {id:'w20260701',label:'01 – 05 Jul 2026',mk:'jul',v:{
@@ -1237,8 +1030,6 @@ const WK=[
       {n:'Thu – Ladies Night x Rayan Woods – Jul 2026 (general)',r:20,re:8677,im:18259,cl:108,sp:70.74,note:'New combined event concept with high click volume.'},
       {n:'Sat – Iris Experience – Jul 2026 (general)',r:11,re:5251,im:10511,cl:34,sp:40.29,note:'Saturday experience activation with consistent results.'},
       {n:'Sat – Silver Fox – 18 Jul 2026 (general)',r:9,re:1823,im:3807,cl:17,sp:18.63,note:'Early-stage activation for the 18 Jul event, still building reach.'}]},
-    yamas:{r:17,re:7485,im:24440,cl:87,sp:68.32,rt:'Conv. Started',ads:[
-      {n:'Saturdays – Jul 2026 (general)',r:17,re:7485,im:24440,cl:87,sp:68.32,note:'Yamas reactivating for July with a Saturday-focused concept.'}]},
     mez:{r:74,re:37085,im:72463,cl:308,sp:340.01,rt:'Conv. Started',ads:[
       {n:'Wed – Ladies Night – Jul 2026 (general)',r:14,re:3749,im:5889,cl:33,sp:45.10,note:'Ladies Night continues into July with steady results.'},
       {n:'Thursdays Offer – Jul 2026 (general)',r:20,re:12464,im:28016,cl:101,sp:121.84,note:'Top Mez result this week. Highest reach and spend of the set.'},
@@ -1252,22 +1043,10 @@ const WK=[
       {n:'Thursdays – Jul 2026 (general)',r:14,re:13025,im:26014,cl:97,sp:102.91,note:'Strong Thursday activation with solid results.'},
       {n:'Tuesdays – Jul 2026 (general)',r:4,re:4323,im:9814,cl:35,sp:55.23,note:'New Tuesday activation for July at moderate spend.'},
       {n:'Dimanche au Port – Jul 2026 (general)',r:6,re:2658,im:4391,cl:27,sp:19.21,note:'New Sunday concept launched for July.'}]},
-    bdpb:{r:76,re:23887,im:48605,cl:330,sp:306.94,rt:'Conv. Started',ads:[
-      {n:'Night Dinners – Jul 2026 (general)',r:9,re:3370,im:8276,cl:35,sp:52.62,note:'Night Dinners continuing into July.'},
-      {n:'Mon – Dolce Far Niente – Jul 2026 (general)',r:5,re:1588,im:3595,cl:25,sp:51.49,note:'Consistent Monday activation with moderate results.'},
-      {n:'Wed – Amazonia – Jul 2026 (general)',r:10,re:3864,im:7430,cl:34,sp:54.06,note:'Steady midweek results, in line with June performance.'},
-      {n:'Tue – Ete D\'Azure – Jul 2026 (general)',r:18,re:4532,im:9411,cl:60,sp:50.88,note:'Best BDP Beach conv. result this week.'},
-      {n:'Generic – Jul 2026 (general)',r:18,re:5779,im:10485,cl:110,sp:48.85,note:'Generic now tracked as Conv. Started — previously a profile-visit campaign in June.'},
-      {n:'Thu – Greek Night – Jul 2026 (general)',r:16,re:4754,im:9408,cl:66,sp:49.04,note:'New Thursday dining concept launched for July.'}]},
     gym:{r:1611,re:49806,im:66086,cl:1594,sp:85.30,rt:'Profile Visits',ads:[
       {n:'Classes – Jul 2026 (general)',r:671,re:17209,im:19712,cl:666,sp:31.16,note:'Top Gym result this week. Classes driving highest profile-visit volume.'},
       {n:'Generic – Jul 2026 (general)',r:485,re:11779,im:16303,cl:476,sp:23.07,note:'Consistent always-on generic performance.'},
       {n:'PT – Jul 2026 (general)',r:455,re:20818,im:30071,cl:452,sp:31.07,note:'Highest Gym reach this week with the PT activation.'}]},
-    irism:{r:0,pv:1577,re:40278,im:61778,cl:1280,sp:91.52,rt:'Profile Visits',ads:[
-      {n:'Opening – 25 Jul 2026 (Egypt)',r:0,pv:1059,re:29835,im:47884,cl:879,sp:54.98,note:'Egypt audience activation for the 25 Jul opening. Strong profile-visit volume in first week.'},
-      {n:'Opening – 25 Jul 2026 (GCC)',r:0,pv:518,re:10443,im:13894,cl:401,sp:36.54,note:'GCC audience activation for the 25 Jul opening. Complementing the Egypt campaign.'}]},
-    random:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 29–30 Jun 2026 ─────────────────────────────────
   {id:'w20260629',label:'29 – 30 Jun 2026',mk:'jun',v:{
@@ -1283,7 +1062,6 @@ const WK=[
       {n:'Thu – Rayan Woods x Alex Twin – 02 Jul 2026 (general)',r:1,re:2869,im:3619,cl:8,sp:14.66,note:'Pre-event spend ahead of the 02 Jul date.'},
       {n:'Sunset – Jun 2026 (general)',r:11,re:11308,im:14007,cl:112,sp:48.16,note:'Best Iris result these 2 days. Highest reach of the Iris set.'},
       {n:'Sunset – Jul 2026 (general)',r:3,re:744,im:1018,cl:7,sp:4.51,note:'New July creative launched in the final days of June.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:19,re:23321,im:31124,cl:83,sp:114.30,rt:'Conv. Started',ads:[
       {n:'Sun – Mehiko – Jun 2026 (general)',r:3,re:2722,im:3598,cl:8,sp:13.94,note:'Final Sunday Mehiko spend for June.'},
       {n:'Wed – Ladies Night – Jun 2026 (general)',r:6,re:2614,im:2833,cl:16,sp:20.07,note:'Closing spend on Ladies Night for June.'},
@@ -1295,17 +1073,10 @@ const WK=[
       {n:'Tuesdays – Jun 2026 (general)',r:2,re:6339,im:8669,cl:21,sp:36.90,note:'Closing Tuesday spend for June.'},
       {n:'Sunset – Jun 2026 (general)',r:1,re:6252,im:8332,cl:17,sp:40.04,note:'End-of-month Sunset spend.'},
       {n:'Signature Night – Jun 2026 (RTG)',r:7,re:17732,im:19568,cl:87,sp:66.11,note:'Highest BDP reach these 2 days — retargeting running strong into month end.'}]},
-    bdpb:{r:9,pv:191,re:20183,im:23933,cl:216,sp:87.03,rt:'Conv. Started',ads:[
-      {n:'Generic – Jun 2026 (general)',r:0,pv:191,re:11699,im:12295,cl:174,sp:17.29,note:'Profile-visit awareness ad closing June (191 profile visits).'},
-      {n:'Mon – Dolce Far Niente – Jun 2026 (general)',r:1,re:1041,im:1257,cl:10,sp:17.78,note:'End-of-month spend, minimal conversation volume.'},
-      {n:'Wed – Amazonia – Jun 2026 (general)',r:2,re:1942,im:2545,cl:6,sp:15.64,note:'Closing midweek spend for June.'},
-      {n:'Tue – Ete D\'Azure – Jun 2026 (general)',r:5,re:3357,im:4210,cl:21,sp:15.35,note:'Best BDP Beach conv. result these 2 days.'},
-      {n:'Night Dinners – Jun 2026 (general)',r:1,re:2144,im:3626,cl:5,sp:20.97,note:'Final Night Dinners spend for June.'}]},
     gym:{r:619,re:47854,im:49300,cl:617,sp:49.93,rt:'Profile Visits',ads:[
       {n:'PT – Jun 2026 (general)',r:146,re:16496,im:16798,cl:149,sp:12.47,note:'Final 2 days of the June PT activation.'},
       {n:'Classes – Jun 2026 (general)',r:303,re:16067,im:16589,cl:303,sp:21.30,note:'Best Gym result these 2 days. Classes closing June strongly.'},
       {n:'Generic – Jun 2026 (general)',r:170,re:15291,im:15913,cl:165,sp:16.16,note:'Always-on generic closing out June.'}]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 22–28 Jun 2026 ─────────────────────────────────
   {id:'w20260622',label:'22 – 28 Jun 2026',mk:'jun',v:{
@@ -1321,8 +1092,6 @@ const WK=[
       {n:'Thursdays – Jun 2026 (general)',r:9,re:3735,im:8856,cl:28,sp:54.65,note:'Steady midweek activation at modest spend.'},
       {n:'Thu – Rayan Woods x Geed & Jam – 25 Jun 2026 (general)',r:1,re:1912,im:3957,cl:8,sp:29.93,note:'Early-stage activation for the 25 Jun event — limited reach so far.'},
       {n:'Thu – Rayan Woods x Alex Twin – 04 Jul 2026 (general)',r:4,re:3533,im:6158,cl:29,sp:30.08,note:'New ad launched ahead of the 04 Jul event, still ramping up.'}]},
-    yamas:{r:6,re:9628,im:19496,cl:63,sp:47.02,rt:'Conv. Started',ads:[
-      {n:'Fri – Ruma – 26 Jun 2026 (general)',r:6,re:9628,im:19496,cl:63,sp:47.02,note:'Single activation for the 26 Jun event. High reach relative to conversation volume so far.'}]},
     mez:{r:102,re:37560,im:81079,cl:304,sp:418.87,rt:'Conv. Started',ads:[
       {n:'Sun – Mehiko – Jun 2026 (general)',r:12,re:6495,im:14279,cl:41,sp:77.78,note:'Continued steady performance, in line with prior weeks.'},
       {n:'Wed – Ladies Night – Jun 2026 (general)',r:37,re:8424,im:13964,cl:82,sp:103.56,note:'Best Mez result this week, strongest conversation volume of the set.'},
@@ -1334,17 +1103,10 @@ const WK=[
       {n:'Tuesdays – Jun 2026 (general)',r:5,re:5206,im:10124,cl:28,sp:42.14,note:'New midweek activation with modest early results.'},
       {n:'Sunset – Jun 2026 (general)',r:2,re:4102,im:6860,cl:15,sp:39.03,note:'Lowest conversation volume of the BDP set this week.'},
       {n:'Signature Night – Jun 2026 (RTG)',r:7,re:11518,im:16693,cl:106,sp:70.32,note:'Retargeting activation with the highest reach of the BDP set.'}]},
-    bdpb:{r:109,pv:2286,re:71858,im:126931,cl:2238,sp:581.99,rt:'Conv. Started',ads:[
-      {n:'Generic – Jun 2026 (general)',r:0,pv:2286,re:46136,im:67385,cl:1958,sp:109.57,note:'Always-on awareness ad. Tracked by profile visits (2,286) rather than messaging conversations — highest reach of the BDP Beach set this week.'},
-      {n:'Mon – Dolce Far Niente – Jun 2026 (general)',r:7,re:4092,im:6988,cl:45,sp:113.45,note:'Continued moderate conversation volume relative to spend.'},
-      {n:'Wed – Amazonia – Jun 2026 (general)',r:22,re:5695,im:13867,cl:66,sp:110.74,note:'Solid midweek conversation volume, consistent with prior weeks.'},
-      {n:'Tue – Ete D\'Azure – Jun 2026 (general)',r:51,re:9713,im:21580,cl:116,sp:109.97,note:'Best conversation volume among the BDP Beach dining ads this week.'},
-      {n:'Night Dinners – Jun 2026 (general)',r:29,re:6222,im:17111,cl:53,sp:138.26,note:'Highest spend of the BDP Beach dining set, with improved conversation volume.'}]},
     gym:{r:4018,re:165406,im:229086,cl:4027,sp:254.09,rt:'Profile Visits',ads:[
       {n:'PT – Jun 2026 (general)',r:973,re:53612,im:84256,cl:969,sp:69.13,note:'Lowest spend of the Gym set with strong profile-visit volume.'},
       {n:'Classes – Jun 2026 (general)',r:1840,re:58419,im:71119,cl:1865,sp:105.46,note:'Top Gym result this week, highest profile-visit volume of the set.'},
       {n:'Generic – Jun 2026 (general)',r:1205,re:53375,im:73711,cl:1193,sp:79.50,note:'Steady always-on performance, consistent with prior weeks.'}]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 15–21 Jun 2026 ─────────────────────────────────
   {id:'w20260615',label:'15 – 21 Jun 2026',mk:'jun',v:{
@@ -1356,8 +1118,6 @@ const WK=[
       {n:'Fridays – Jun 2026 (general)',r:25,re:9677,im:26594,cl:99,sp:130.69,note:'Friday format converting well at higher spend. Solid week-over-week consistency.'},
       {n:'Thu – Rayan Woods – 18 Jun 2026 (general)',r:11,re:8946,im:17526,cl:45,sp:74.98,note:'Event ad for 18 Jun date. Moderate conv. relative to reach — monitor post-event performance.'},
       {n:'Thu – Rayan Woods – 25 Jun 2026 (general)',r:9,re:2870,im:7053,cl:28,sp:44.99,note:'Early-stage activation for upcoming 25 Jun event. Limited reach so far — too early to judge.'}]},
-    yamas:{r:13,re:12292,im:31731,cl:171,sp:99.93,rt:'Conv. Started',ads:[
-      {n:'Schedule – 20 Jun 2026 (general)',r:13,re:12292,im:31731,cl:171,sp:99.93,note:'High reach and click volume but low conv. rate. Event ad for 20 Jun — assess closer to the date.'}]},
     mez:{r:86,re:37511,im:85615,cl:362,sp:380.46,rt:'Conv. Started',ads:[
       {n:'Sun – Mehiko – Jun 2026 (general)',r:4,re:7277,im:16595,cl:62,sp:77.04,note:'Lowest conv. of the Mez set this week despite solid reach. Monitor for fatigue.'},
       {n:'Wed – Ladies Night – Jun 2026 (general)',r:28,re:8509,im:16036,cl:94,sp:97.55,note:'Strong Ladies Night conv. continuing. Efficient spend-to-result ratio — scale.'},
@@ -1366,18 +1126,10 @@ const WK=[
     bdp:{r:59,re:21586,im:57616,cl:223,sp:218.56,rt:'Conv. Started',ads:[
       {n:'Thursdays – Jun 2026 (general)',r:22,re:10885,im:29946,cl:101,sp:102.68,note:'First BDP activation in June. Solid Thursday conv. to start the month — maintain.'},
       {n:'Wed – Ladies Night – Jun 2026 (general)',r:37,re:10701,im:27670,cl:122,sp:115.88,note:'Best BDP result this week. Ladies Night driving highest conv. — scale for remaining June weeks.'}]},
-    bdpb:{r:86,pv:2434,re:63569,im:124968,cl:2426,sp:616.65,rt:'Conv. Started',ads:[
-      {n:'Generic – Jun 2026 (general)',r:0,pv:2434,re:37639,im:62053,cl:2081,sp:96.78,note:'Always-on awareness ad. Tracked by profile visits (2,434) rather than messaging conversations — strongest reach in the portfolio this week.'},
-      {n:'Thu – Le Bleu D\'Athene – Jun 2026 (general)',r:18,re:4744,im:9821,cl:72,sp:79.29,note:'Steady second-week performance for this dining concept.'},
-      {n:'Mon – Dolce Far Niente – Jun 2026 (general)',r:13,re:3788,im:7727,cl:40,sp:110.89,note:'Higher spend relative to conversation volume this week.'},
-      {n:'Wed – Amazonia – Jun 2026 (general)',r:18,re:5556,im:14339,cl:66,sp:113.80,note:'Consistent midweek results, in line with the prior week.'},
-      {n:'Tue – Ete D\'Azure – Jun 2026 (general)',r:24,re:6540,im:15267,cl:112,sp:113.47,note:'Best conversation volume among the BDP Beach dining ads this week.'},
-      {n:'Night Dinners – Jun 2026 (general)',r:13,re:5302,im:15761,cl:55,sp:102.42,note:'Lower conversation volume relative to spend this week.'}]},
     gym:{r:2246,re:77319,im:100458,cl:2209,sp:118.81,rt:'Profile Visits',ads:[
       {n:'PT – Jun 2026 (general)',r:195,re:6756,im:8944,cl:190,sp:8.89,note:'Exceptional efficiency — lowest spend, strong profile-visit volume. Best cost-per-result in the portfolio.'},
       {n:'Classes – Jun 2026 (general)',r:1239,re:39807,im:48308,cl:1235,sp:62.74,note:'Top Gym result this week. Classes campaign driving the highest profile-visit volume — scale further.'},
       {n:'Generic – Jun 2026 (general)',r:812,re:30756,im:43206,cl:784,sp:47.18,note:'Strong always-on generic performance. High visit volume at efficient spend — maintain and scale.'}]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 08–14 Jun 2026 ─────────────────────────────────
   {id:'w20260608',label:'08 – 14 Jun 2026',mk:'jun',v:{
@@ -1390,23 +1142,12 @@ const WK=[
       {n:'Thu – Rayan Woods – 11 Jun 2026',r:2,re:8797,im:17819,cl:40,sp:63.26,note:'High reach but low conv. relative to spend. Event-specific audience may need retargeting refinement.'},
       {n:'Sat – Iris Experience – Plastik Funk – 13 Jun 2026',r:5,re:3753,im:7739,cl:21,sp:46.33,note:'Event activation with moderate results. Plastik Funk audience engaged — assess post-event for scale.'},
       {n:'Sun – 14 Jun 2026',r:14,re:6514,im:14253,cl:47,sp:64.97,note:'Top Iris result this week. Sunday audience converting strongly — scale for upcoming Sundays.'}]},
-    yamas:{r:36,re:24459,im:57901,cl:157,sp:129.99,rt:'Conv. Started',ads:[
-      {n:'Thu – Nic Merheb – 11 Jun 2026',r:17,re:13434,im:27820,cl:66,sp:65.00,note:'Strong Thursday activation. Highest reach for Yamas this week — Nic Merheb driving quality traffic.'},
-      {n:'Sat – Matt Merheb – 13 Jun 2026',r:19,re:11025,im:30081,cl:91,sp:64.99,note:'Best Yamas result this week. Matt Merheb Saturday driving high click volume at efficient spend.'}]},
     mez:{r:54,re:22148,im:48036,cl:169,sp:196.45,rt:'Conv. Started',ads:[
       {n:'Sun – Mehiko – Jun 2026',r:14,re:6237,im:14871,cl:40,sp:65.86,note:'Consistent Sunday Mehiko performance continuing into June. Steady audience — maintain.'},
       {n:'Wed – Ladies Night – Jun 2026',r:13,re:7964,im:15706,cl:65,sp:66.61,note:'Ladies Night holding strong into new month. Active audience with high click volume.'},
       {n:'Sunset – Jun 2026',r:27,re:7947,im:17459,cl:64,sp:63.98,note:'Top Mez result this week. Sunset concept driving highest conv. — scale budget for mid-June.'}]},
     bdp:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    bdpb:{r:53,pv:1751,re:40450,im:70409,cl:1713,sp:240.05,rt:'Conv. Started',ads:[
-      {n:'Generic – Jun 2026',r:0,pv:1751,re:24930,im:38857,cl:1543,sp:55.24,note:'Always-on awareness ad. Tracked by profile visits (1,751) rather than messaging conversations — highest reach of the BDP Beach set this period.'},
-      {n:'Thu – Le Bleu D\'Athene – Jun 2026',r:16,re:4539,im:9983,cl:62,sp:54.33,note:'New Thursday dining concept performing well in week one.'},
-      {n:'Mon – Dolce Far Niente – Jun 2026',r:0,re:1988,im:3438,cl:18,sp:34.94,note:'No tracked conversations this week despite click activity.'},
-      {n:'Wed – Amazonia – Jun 2026',r:12,re:3470,im:7107,cl:41,sp:39.49,note:'Solid midweek results for new concept.'},
-      {n:'Tue – Ete D\'Azure – Jun 2026',r:14,re:3859,im:7083,cl:34,sp:36.19,note:'Steady Tuesday activation finding its audience in first week.'},
-      {n:'Night Dinners – Jun 2026',r:11,re:1664,im:3941,cl:15,sp:19.86,note:'Lowest reach of the BDP Beach ads this week.'}]},
     gym:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 01–07 Jun 2026 ─────────────────────────────────
   {id:'w20260601',label:'01 – 07 Jun 2026',mk:'jun',v:{
@@ -1414,15 +1155,12 @@ const WK=[
       {n:'Private Dining – 14 Jun 2026 (general)',r:14,re:1940,im:4923,cl:15,sp:33.28,note:'Early June activation for the 14 Jun Private Dining event. Targeted audience converting — keep running into event week.'}]},
     iris:{r:8,re:1756,im:4146,cl:15,sp:11.06,rt:'Conv. Started',ads:[
       {n:'Generic – Jun 2026',r:8,re:1756,im:4146,cl:15,sp:11.06,note:'Minimal opening-week spend. Always-on generic active at low budget — allow to ramp up from week 2.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:68,re:20220,im:41652,cl:177,sp:149.90,rt:'Conv. Started',ads:[
       {n:'Sun – Mehiko – Jun 2026',r:12,re:5300,im:11959,cl:40,sp:50.34,note:'Mehiko Sunday continues strong from May. Clean week-one carry-over performance.'},
       {n:'Wed – Ladies Night – Jun 2026',r:22,re:7272,im:14159,cl:59,sp:50.53,note:'Best Mez result this week. Ladies Night immediately active in June — scale for mid-month.'},
       {n:'Sunset – Jun 2026',r:34,re:7648,im:15534,cl:78,sp:49.03,note:'Highest conv. for Mez week one. Sunset concept delivering efficiently from day one — scale.'}]},
     bdp:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
     gym:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 25–31 May 2026 ─────────────────────────────────
   {id:'w20260525',label:'25 – 31 May 2026',mk:'may',v:{
@@ -1434,7 +1172,6 @@ const WK=[
       {n:'Schedule – 31 May',r:9,re:2349,im:5215,cl:18,sp:25.88,note:'Lower conv. rate vs other Iris ads. Monitor next week before scaling.'},
       {n:'Sun – Sound of Iris (31 May)',r:37,re:6361,im:16981,cl:48,sp:99.10,note:'Top result for Iris this week. Sound of Iris concept driving strong conv. — scale for repeat events.'},
       {n:'Sunset – 31 May',r:31,re:5219,im:11838,cl:48,sp:49.96,note:'High results at efficient spend. Sunset event format working well for Iris.'}]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:73,re:21477,im:53174,cl:221,sp:242.81,rt:'Conv. Started',ads:[
       {n:'Thurs – Ladies Night',r:16,re:5667,im:10523,cl:46,sp:47.59,note:'Steady Ladies Night results week-over-week. Consistent Thursday audience — maintain.'},
       {n:'Mez Night',r:32,re:3475,im:13774,cl:77,sp:75.57,note:'Best Mez Night result in May. Retargeting pool active — scale for next month.'},
@@ -1442,12 +1179,9 @@ const WK=[
     bdp:{r:82,re:44576,im:102612,cl:537,sp:431.94,rt:'Conv. Started',ads:[
       {n:'Cheers to Thursdays',r:48,re:29797,im:62967,cl:422,sp:231.98,note:'Best BDP result this month. High click and conv. volume — strong scale candidate.'},
       {n:'Eid Schedule – 31 May',r:34,re:14779,im:39645,cl:115,sp:199.96,note:'Eid event activation with solid results. Assess performance for future special-event campaigns.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
     gym:{r:1512,re:67588,im:102801,cl:1503,sp:91.18,rt:'Profile Visits',ads:[
       {n:'Generic',r:763,re:51338,im:82531,cl:759,sp:52.22,note:'Broad gym awareness maintaining strong reach. Consistent profile visit volume.'},
       {n:'Classes',r:749,re:16250,im:20270,cl:744,sp:38.96,note:'Near-perfect click-to-visit parity. Reliable week-over-week performer.'}]},
-    hr:{r:74,re:9338,im:9783,cl:74,sp:5.27,rt:'Link Clicks',ads:[
-      {n:'Addmind Jobs – 25 May',r:74,re:9338,im:9783,cl:74,sp:5.27,note:'Spend significantly reduced vs prior weeks. Campaign winding down — monitor remaining reach.'}]},
   }},
   // ── 18–24 May 2026 ─────────────────────────────────
   {id:'w20260518',label:'18 – 24 May 2026',mk:'may',v:{
@@ -1458,8 +1192,6 @@ const WK=[
     iris:{r:28,re:9573,im:20552,cl:72,sp:77.01,rt:'Conv. Started',ads:[
       {n:'Rooftop Opening – 28 May',r:25,re:6491,im:13691,cl:46,sp:52.90,note:'Best Iris result this week. Rooftop event generating strong pre-launch conv. — scale.'},
       {n:'Schedule – 31 May',r:3,re:3082,im:6861,cl:26,sp:24.11,note:'Moderate results in first week. Monitor performance as event date approaches.'}]},
-    yamas:{r:1,re:373,im:410,cl:1,sp:1.07,rt:'Conv. Started',ads:[
-      {n:"Fri – ED'N'RAY (22 May)",r:1,re:373,im:410,cl:1,sp:1.07,note:'Very limited spend and minimal results this week. One-day activation — low data volume.'}]},
     mez:{r:75,re:22737,im:56304,cl:208,sp:268.39,rt:'Conv. Started',ads:[
       {n:'Generic',r:9,re:2603,im:3478,cl:12,sp:16.80,note:'Low results vs spend for generic campaign. Review audience targeting and creative.'},
       {n:'Thurs – Ladies Night',r:29,re:11289,im:27309,cl:95,sp:113.12,note:'Highest Ladies Night result in May. Strong event audience — scale for June.'},
@@ -1469,14 +1201,9 @@ const WK=[
       {n:'Signature Night',r:0,re:3001,im:3564,cl:2,sp:17.72,note:'No conversions this week despite spend. Pause and review RTG audience pool.'},
       {n:'Cheers to Thursdays',r:6,re:2777,im:3730,cl:15,sp:18.00,note:'First week of new Thursday activation. Early results promising — keep running.'},
       {n:'Sunday Brunch',r:12,re:2834,im:3633,cl:24,sp:16.53,note:'Efficient Sunday Brunch results at low spend. Good conv. rate — maintain.'}]},
-    bdpb:{r:2852,re:69818,im:142922,cl:2852,sp:249.92,rt:'Link Clicks',ads:[
-      {n:'Opening – 23 May 2026 (general)',r:2852,re:69818,im:142922,cl:2852,sp:249.92,note:'Exceptional launch activation. Highest reach in the portfolio this month — BDP Beach opening performing at full scale. Full May 2026 campaign (1–31 May).'}]},
     gym:{r:1689,re:69889,im:102543,cl:1634,sp:95.29,rt:'Profile Visits',ads:[
       {n:'Generic',r:825,re:51633,im:80069,cl:773,sp:54.00,note:'Broad gym awareness maintaining strong reach. Consistent profile visit volume.'},
       {n:'Classes',r:864,re:18256,im:22474,cl:861,sp:41.29,note:'Classes near-perfect click-to-visit parity. Top gym performer — scale budget.'}]},
-    hr:{r:1504,re:99241,im:209731,cl:1504,sp:108.16,rt:'Link Clicks',ads:[
-      {n:'Addmind Jobs – 25 May',r:1390,re:86340,im:195689,cl:1390,sp:100.01,note:'Strong job ad performance. High reach and click volume — keep running.'},
-      {n:'Addmind Jobs – 18 May (BDP Beach)',r:114,re:12901,im:14042,cl:114,sp:8.15,note:'Secondary job activation wrapping up. Efficient remaining spend.'}]},
   }},
   // ── 25–31 May 2026 ─────────────────────────────────  // ── 11–17 May 2026 ─────────────────────────────────
   {id:'w20260511',label:'11 – 17 May 2026',mk:'may',v:{
@@ -1486,49 +1213,35 @@ const WK=[
       {n:'Expertise',r:1,re:685,im:769,cl:2,sp:4.51,note:'Very limited results. Test creative and audience before increasing budget.'},
       {n:'Lifestyle',r:1,re:639,im:788,cl:1,sp:3.55,note:'Low volume first week. Monitor engagement trend before scaling.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:22,re:22473,im:45895,cl:112,sp:149.43,rt:'Conv. Started',ads:[
-      {n:'Fri – CEE & Alfred (15 May)',r:9,re:12171,im:25225,cl:66,sp:74.48,note:'Solid Friday night activation. Reliable event audience — keep running.'},
-      {n:"Sat – ED'N'RAY (16 May)",r:13,re:10302,im:20670,cl:46,sp:74.95,note:'Best Yamas result this week. Strong Saturday engagement — scale for upcoming dates.'}]},
     mez:{r:66,re:19606,im:39781,cl:136,sp:187.48,rt:'Conv. Started',ads:[
       {n:'Generic',r:33,re:7973,im:17381,cl:63,sp:82.49,note:'Broad campaign delivering steady conversions. Efficient cost per result.'},
       {n:'Thurs – Ladies Night',r:13,re:5264,im:9014,cl:25,sp:39.19,note:'Consistent Ladies Night results. Thursday audience well-targeted — maintain.'},
       {n:'Mez Night',r:14,re:2736,im:7294,cl:31,sp:34.92,note:'Retargeting performing well. High frequency-to-result — keep running.'},
       {n:'Sun – Mehiko',r:6,re:3633,im:6092,cl:17,sp:30.88,note:'Lower results vs other Mez ads. Review creative and audience overlap.'}]},
     bdp:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:1892,re:73591,im:103766,cl:1843,sp:96.52,rt:'Profile Visits',ads:[
       {n:'Generic',r:895,re:52631,im:78745,cl:857,sp:55.14,note:'Widest reach in account. Broad gym awareness delivering strong volume.'},
       {n:'Classes',r:997,re:20960,im:25021,cl:986,sp:41.38,note:'Top gym performer this week. Near-perfect visit-to-click parity — scale budget.'}]},
-    hr:{r:2731,re:165102,im:353249,cl:2731,sp:186.52,rt:'Link Clicks',ads:[
-      {n:'Addmind Jobs – 25 May',r:1535,re:86453,im:196364,cl:1535,sp:94.69,note:'Exceptional reach and click volume. Job ad resonating strongly — scale for extended run.'},
-      {n:'Addmind Jobs – 18 May (BDP Beach)',r:1196,re:78649,im:156885,cl:1196,sp:91.83,note:'Strong dual-activation performance. Healthy cost per click — keep running.'}]},
   }},
   // ── 04–10 May 2026 ─────────────────────────────────
   {id:'w20260504',label:'04 – 10 May 2026',mk:'may',v:{
     clap:{r:8,re:3777,im:7317,cl:22,sp:30.81,rt:'Conv. Started',ads:[
       {n:'Sunset',r:8,re:3777,im:7317,cl:22,sp:30.81,note:'First Sunset activation in May. Good opening week — keep running.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:31,re:4762,im:10742,cl:58,sp:50.64,rt:'Conv. Started',ads:[
       {n:'Generic',r:31,re:4762,im:10742,cl:58,sp:50.64,note:'Solid first week results. Mezcaleria generic campaign engaging well with existing audience.'}]},
     bdp:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:1288,re:50299,im:65282,cl:1244,sp:66.90,rt:'Profile Visits',ads:[
       {n:'Generic',r:616,re:35235,im:45654,cl:573,sp:38.55,note:'Broad gym awareness maintaining strong reach. Consistent profile visit volume.'},
       {n:'Classes',r:672,re:15064,im:19628,cl:671,sp:28.35,note:'Near-perfect click-to-visit parity. Classes audience highly motivated — scale budget.'}]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── 01–03 May 2026 ─────────────────────────────────
   {id:'w20260501',label:'01 – 03 May 2026',mk:'may',v:{
     clap:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:9,re:5776,im:9307,cl:12,sp:27.60,rt:'Conv. Started',ads:[
-      {n:'Sat – Antonio & Zakh carry-over',r:9,re:5776,im:9307,cl:12,sp:27.60,note:'Carry-over April activation. Strong 3-day result — good format for future short-window events.'}]},
     mez:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     bdp:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     gym:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},
   }},
   // ── Apr weeks below ──────────────────────────────────
 
@@ -1539,69 +1252,57 @@ const WK=[
       {n:'Weddings',r:7,re:2649,im:4479,cl:12,sp:26.61,note:'Lower results vs previous weeks. Short 4-day window — monitor frequency before extending budget.'},
       {n:'Terrace Opening',r:39,re:14002,im:29918,cl:73,sp:149.88,note:'Strong launch activation. High conv. volume for a new event format — scale for future terrace events.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:14,re:6729,im:14021,cl:21,sp:47.34,rt:'Conv. Started',ads:[
-      {n:'Sat – Antonio & Zakh (02 May)',r:14,re:6729,im:14021,cl:21,sp:47.34,note:'Short-window activation bridging into May. Good early traction — assess full-week results in May.'}]},
     mez:{r:31,re:9429,im:17382,cl:58,sp:100.47,rt:'Conv. Started',ads:[
       {n:'Thurs – Ladies Night',r:10,re:4327,im:7668,cl:24,sp:40.45,note:'New Ladies Night activation performing well. Consistent Thursday audience engagement.'},
       {n:'Mez Night',r:8,re:1249,im:2781,cl:13,sp:18.11,note:'Retargeting holding results at lower spend. Efficient cost per message in short window.'},
       {n:'Sun – Mehiko',r:13,re:3853,im:6933,cl:21,sp:41.91,note:'Sunday activation showing steady results. Good conversion rate for weekend audience.'}]},
     bdp:{r:18,re:4101,im:8467,cl:21,sp:50.89,rt:'Conv. Started',ads:[
       {n:'Signature Night',r:18,re:4101,im:8467,cl:21,sp:50.89,note:'Short window but solid conv. count. RTG audience converting well — maintain.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:1488,re:78766,im:101722,cl:1384,sp:74.53,rt:'Profile Visits',ads:[
       {n:'PT',r:398,re:15394,im:19160,cl:362,sp:19.84,note:'Efficient PT visits at low spend. Strong click-to-visit parity.'},
       {n:'Classes',r:510,re:27192,im:29070,cl:492,sp:23.11,note:'Classes consistently top-performing in gym cluster. Maintain budget.'},
       {n:'Generic',r:580,re:36180,im:53492,cl:530,sp:31.58,note:'Broad awareness delivering volume. Healthy profile visit rate across wide audience.'}]},
   
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},}},
+}},
   // ── 20–26 Apr 2026 ──────────────────────────────────
   {id:'w20260420',label:'20 – 26 Apr 2026',mk:'apr',v:{
     clap:{r:17,re:5080,im:10489,cl:40,sp:57.63,rt:'Conv. Started',ads:[
       {n:'Weddings',r:17,re:5080,im:10489,cl:40,sp:57.63,note:'Consistent Weddings performance. Stable conv. volume across April — keep running.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:24,re:11391,im:30164,cl:84,sp:75.00,rt:'Conv. Started',ads:[
-      {n:'Fri – Jom & Terry (24 Apr)',r:24,re:11391,im:30164,cl:84,sp:75.00,note:'Strong Friday night event activation. High impressions and good conv. count — scale for similar events.'}]},
     mez:{r:46,re:16749,im:36593,cl:135,sp:176.81,rt:'Conv. Started',ads:[
       {n:'Thurs – Ladies Night',r:23,re:7410,im:14937,cl:58,sp:72.39,note:'New Ladies Night ad performing strongly in first full week. Best result in Mez this period — scale.'},
       {n:'Mez Night',r:10,re:2646,im:8728,cl:45,sp:46.43,note:'Retargeting pool delivering steady results. Efficient cost per message — maintain.'},
       {n:'Sun – Mehiko',r:13,re:6693,im:12928,cl:32,sp:57.99,note:'Good impressions but lower conv. vs spend. Review creative and audience overlap with other Mez ads.'}]},
     bdp:{r:35,re:7743,im:18239,cl:50,sp:100.91,rt:'Conv. Started',ads:[
       {n:'Signature Night',r:35,re:7743,im:18239,cl:50,sp:100.91,note:'RTG campaign holding strong. Best BDP weekly result this month — keep running.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:2778,re:137557,im:212492,cl:2682,sp:142.76,rt:'Profile Visits',ads:[
       {n:'PT',r:680,re:28868,im:39533,cl:648,sp:38.66,note:'Solid PT visit numbers. Consistent audience and efficient spend across April.'},
       {n:'Classes',r:984,re:46767,im:57355,cl:961,sp:44.89,note:'Top performing gym ad this week. High visit-to-click parity — scale budget.'},
       {n:'Generic',r:1114,re:61922,im:115604,cl:1073,sp:59.21,note:'Widest reach in account. Broad awareness delivering strong volume.'}]},
   
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},}},
+}},
   // ── 13–19 Apr 2026 ──────────────────────────────────
   {id:'w20260413',label:'13 – 19 Apr 2026',mk:'apr',v:{
     clap:{r:18,re:6975,im:12753,cl:31,sp:65.19,rt:'Conv. Started',ads:[
       {n:'Weddings',r:18,re:6975,im:12753,cl:31,sp:65.19,note:'Best result-to-spend ratio for Weddings this April. Audience engagement improving — scale budget.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:12,re:13577,im:30043,cl:55,sp:74.99,rt:'Conv. Started',ads:[
-      {n:"Sat – ED'N'RAY (18 Apr)",r:12,re:13577,im:30043,cl:55,sp:74.99,note:'Moderate results. Single activation this week — monitor audience overlap with previous weeks.'}]},
     mez:{r:27,re:6655,im:19746,cl:68,sp:102.75,rt:'Conv. Started',ads:[
       {n:'Thurs – Messriya',r:18,re:4686,im:9652,cl:35,sp:51.34,note:'Consistent weekly performer. Good conv. rate for Thursday night event — keep running.'},
       {n:'Mez Night',r:9,re:1969,im:10094,cl:33,sp:51.41,note:'Retargeting pool delivering steady results. Efficient cost per message — maintain.'}]},
     bdp:{r:53,re:15797,im:36876,cl:188,sp:157.55,rt:'Conv. Started',ads:[
       {n:'Signature Night',r:37,re:8882,im:22110,cl:54,sp:109.25,note:'Highest results in BDP this week. RTG audience converting well — strong candidate to increase budget.'},
       {n:'Thursdays',r:16,re:6915,im:14766,cl:134,sp:48.30,note:'High click volume relative to spend. Event-driven audience responding — keep running.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:3125,re:157466,im:247366,cl:3042,sp:143.62,rt:'Profile Visits',ads:[
       {n:'PT',r:799,re:37113,im:54860,cl:779,sp:39.49,note:'Stable visit volume week-over-week. Personal training audience engaged — maintain.'},
       {n:'Classes',r:1067,re:50385,im:67820,cl:1048,sp:44.64,note:'Top performer in the gym cluster. High visit and click parity — scale budget.'},
       {n:'Generic',r:1259,re:69968,im:124686,cl:1215,sp:59.49,note:'Widest reach in the account. Broad awareness campaign performing consistently.'}]},
   
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},}},
+}},
   // ── 06–12 Apr 2026 ──────────────────────────────────
   {id:'w20260406',label:'06 – 12 Apr 2026',mk:'apr',v:{
     clap:{r:15,re:18216,im:33216,cl:42,sp:50.54,rt:'Conv. Started',ads:[
       {n:'Weddings',r:15,re:18216,im:33216,cl:42,sp:50.54,note:'Strong reach for Weddings this week. Cost-efficient with good conv. volume — keep running.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:38,re:78617,im:141001,cl:232,sp:174.91,rt:'Conv. Started',ads:[
-      {n:'Thu – Nic Merheb (09 Apr)',r:26,re:25735,im:54932,cl:131,sp:99.92,note:'Top result for Yamas this week. Strong event-specific performance — scale for future similar activations.'},
-      {n:'Sat – Rayan (11 Apr)',r:12,re:52882,im:86069,cl:101,sp:74.99,note:'Very high reach but lower conv. rate. Broad audience — tighten targeting to improve efficiency.'}]},
     mez:{r:17,re:12471,im:26609,cl:61,sp:69.06,rt:'Conv. Started',ads:[
       {n:'Thurs – Messriya',r:8,re:9881,im:16145,cl:29,sp:35.17,note:'First week of April for Messriya. Solid start — monitor week 2 before scaling.'},
       {n:'Mez Night',r:9,re:2590,im:10464,cl:32,sp:33.89,note:'Efficient retargeting. High impressions relative to reach signals strong frequency — keep budget steady.'}]},
@@ -1609,38 +1310,32 @@ const WK=[
       {n:'Saturday Brunch (11 Apr)',r:21,re:19851,im:39807,cl:126,sp:99.93,note:'Event-specific activation. Good results for a first-run brunch promo — assess ROI for repeat events.'},
       {n:'Signature Night',r:17,re:10299,im:23042,cl:35,sp:88.78,note:'RTG campaign holding steady. Consistent conversions at controlled spend — maintain.'},
       {n:'Thursdays',r:15,re:21245,im:41282,cl:280,sp:74.36,note:'Highest click volume in BDP. Thursday audience is highly engaged — keep running.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:2546,re:131622,im:197957,cl:2486,sp:118.91,rt:'Profile Visits',ads:[
       {n:'PT',r:653,re:32014,im:47910,cl:635,sp:31.97,note:'Solid PT visit numbers. Consistent audience and efficient spend.'},
       {n:'Classes',r:914,re:38110,im:55427,cl:896,sp:37.30,note:'Classes driving strong visit-to-click ratio. Gym audience responding well.'},
       {n:'Generic',r:979,re:61498,im:94620,cl:955,sp:49.64,note:'Broad awareness holding volume. Healthy profile visit rate across wide audience.'}]},
   
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},}},
+}},
   // ── 01–05 Apr 2026 (Yamas only) ─────────────────────
   {id:'w20260401',label:'01 – 05 Apr 2026',mk:'apr',v:{
     clap:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:15,re:20293,im:38857,cl:64,sp:75.00,rt:'Conv. Started',ads:[
-      {n:'Sun – Rayan & Antonio (05 Apr)',r:15,re:20293,im:38857,cl:64,sp:75.00,note:'Strong weekend activation. Good conv. volume for a short 5-day window — keep format for future.'}]},
     mez:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     bdp:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
   
-    hr:{r:0,re:0,im:0,cl:0,sp:0,rt:'Link Clicks',ads:[]},}},
+}},
   // ── Mar weeks below ──────────────────────────────────
   {id:'w3',label:'23 – 31 Mar 2026',mk:'mar',v:{
     clap:{r:8,re:5597,im:12192,cl:22,sp:51.05,rt:'Conv. Started',ads:[
       {n:'Weddings',r:8,re:5597,im:12192,cl:22,sp:51.05,note:'Consistent performer. Strong results at low cost — maintain current targeting and creative.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
     mez:{r:34,re:10835,im:36302,cl:102,sp:144.79,rt:'Conv. Started',ads:[
       {n:'Thurs – Messriya',r:21,re:8335,im:21597,cl:61,sp:79.42,note:'Highest result volume this week with strong reach. Audience engagement is high — scale budget by 20–30%.'},
       {n:'Mez Night',r:13,re:2500,im:14705,cl:41,sp:65.37,note:'Retargeting ad delivering consistent conversions. Efficient cost per result — keep running.'}]},
     bdp:{r:44,re:21696,im:53382,cl:262,sp:176.50,rt:'Conv. Started',ads:[
       {n:'Thursdays',r:24,re:11318,im:26747,cl:197,sp:79.92,note:'Top performer — highest click volume and results. Strong conversion signal. Ready to scale.'},
       {n:'Signature Night',r:20,re:10378,im:26635,cl:65,sp:96.58,note:'Strong results with premium reach. CPR is healthy. Keep live with audience refresh.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:1806,re:84899,im:107207,cl:1711,sp:75.57,rt:'Profile Visits',ads:[
       {n:'Generic',r:685,re:44890,im:59689,cl:639,sp:34.80,note:'Best reach and volume in gym portfolio. Excellent visit-to-spend ratio — scale to grow audience.'},
       {n:'Classes',r:539,re:23919,im:27483,cl:536,sp:20.58,note:'Highly efficient. Creative resonating well — keep live and test new visuals next cycle.'},
@@ -1650,9 +1345,6 @@ const WK=[
     clap:{r:12,re:5449,im:11324,cl:34,sp:51.05,rt:'Conv. Started',ads:[
       {n:'Weddings',r:12,re:5449,im:11324,cl:34,sp:51.05,note:'Strong results for the budget. Wedding audience converting well — maintain current setup.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:15,re:21534,im:57152,cl:91,sp:149.95,rt:'Conv. Started',ads:[
-      {n:'Fri – Cherry on Pop (Nic x Adeen)',r:6,re:10742,im:29012,cl:43,sp:74.95,note:'Good reach but lower results vs spend. Monitor for frequency fatigue — refresh creative if CTR drops.'},
-      {n:'Sat – Rayan',r:9,re:10792,im:28140,cl:48,sp:75.00,note:'Consistent Saturday performer. Audience engagement stable — keep running through the weekend cycle.'}]},
     mez:{r:25,re:10920,im:33432,cl:102,sp:145.67,rt:'Conv. Started',ads:[
       {n:'Thurs – Messriya',r:17,re:7630,im:18292,cl:44,sp:70.47,note:'Highest result count this week for Mez. Strong CPR — prime candidate for budget increase.'},
       {n:'Mez Night',r:7,re:2036,im:13514,cl:31,sp:71.39,note:'Retargeting pool appears small. High impressions vs low reach — audience may be fatiguing.'},
@@ -1662,7 +1354,6 @@ const WK=[
       {n:'Signature Night',r:11,re:8116,im:26312,cl:48,sp:87.46,note:'Retargeting delivering steady results. Keep frequency controlled for warm audience.'},
       {n:'Sat – Eid Lunch (21 Mar)',r:36,re:14334,im:33475,cl:133,sp:150.00,note:'Outstanding — highest results this week. Event-specific format works. Replicate for future events.'},
       {n:'Schedule (21 Mar)',r:1,re:7214,im:16021,cl:49,sp:49.98,note:'High spend relative to results. Good reach and clicks but conversion is weak — revisit the offer.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:3162,re:192899,im:280331,cl:3248,sp:168.05,rt:'Profile Visits',ads:[
       {n:'Generic',r:1055,re:63281,im:99217,cl:1044,sp:61.66,note:'Strong broad-reach performer. Highest volume in gym — scale budget to maximise coverage.'},
       {n:'Classes',r:903,re:43300,im:57815,cl:934,sp:38.13,note:'Solid and consistent. Visit-to-click ratio excellent — keep live and test new creatives.'},
@@ -1673,15 +1364,11 @@ const WK=[
     clap:{r:9,re:6088,im:11970,cl:120,sp:53.00,rt:'Conv. Started',ads:[
       {n:'Weddings',r:9,re:6088,im:11970,cl:120,sp:53.00,note:'Steady performer with good click volume. Continue and refresh visuals monthly.'}]},
     iris:{r:0,re:0,im:0,cl:0,sp:0,rt:'Conv. Started',ads:[]},
-    yamas:{r:40,re:26498,im:60112,cl:601,sp:150.00,rt:'Conv. Started',ads:[
-      {n:'Sat – Rayan',r:17,re:11261,im:26958,cl:275,sp:75.00,note:'Reliable Saturday activation. Consistent results and click volume — keep this format going.'},
-      {n:"Fri – Cherry on Pop (ED'N'RAY)",r:23,re:15237,im:33154,cl:326,sp:75.00,note:'Best performer this week — highest results and clicks. Scale budget and broaden audience reach.'}]},
     mez:{r:10,re:910,im:11912,cl:154,sp:76.00,rt:'Conv. Started',ads:[
       {n:'Mez Night',r:10,re:910,im:11912,cl:154,sp:76.00,note:'Retargeting ad performing well. Strong CTR despite narrow reach — warm audience is converting.'}]},
     bdp:{r:26,re:23756,im:53053,cl:638,sp:165.78,rt:'Conv. Started',ads:[
       {n:'Signature Night',r:15,re:10874,im:25677,cl:248,sp:88.99,note:'Core retargeting for BDP. Consistent results — refresh creative every 2–3 weeks.'},
       {n:'Thursdays',r:11,re:12882,im:27376,cl:390,sp:76.79,note:'High click-to-result efficiency. Great ROI for spend — scale for broader Thursday reach.'}]},
-    bdpb:{r:0,re:0,im:0,cl:0,sp:0,rt:'Profile Visits',ads:[]},
     gym:{r:3789,re:218585,im:345976,cl:3855,sp:193.15,rt:'Profile Visits',ads:[
       {n:'Generic',r:1069,re:57745,im:91078,cl:1056,sp:61.62,note:'Widest reach in portfolio. Excellent volume-to-spend ratio — scale to grow brand awareness.'},
       {n:'Classes',r:966,re:46883,im:65824,cl:1004,sp:38.64,note:'Highly efficient. Low cost per visit — prioritise keeping this live at all times.'},
@@ -1714,15 +1401,6 @@ const MS={
     jan:{t:740.64,w:[{l:'01–04 Jan',a:'Saturdays, Ladies Night',s:51},{l:'05–11 Jan',a:'Saturdays, Ladies Night',s:171},{l:'12–18 Jan',a:'Saturdays, Untold',s:188},{l:'19–25 Jan',a:'Saturdays, Untold',s:189},{l:'26 Jan–01 Feb',a:'Fri–Untold, Fri–RamiB, Sat–Iris Experience',s:141.64}]},
     feb:{t:562,w:[{l:'01–08 Feb',a:'Fri–RamiB, Sat–Iris Experience',s:178},{l:'09–15 Feb',a:'Fri–Jojo, Sat–Iris Experience, Sat–Mariano, Valentine',s:267},{l:'16–22 Feb',a:'Fri–Jojo',s:16},{l:'23–28 Feb',a:'Sat–Iris Experience',s:101}]},
   }},
-  yamas:{name:'Yamas',c:'#117a65',months:{
-    jan:{t:569.33,w:[{l:'05–11 Jan',a:'Fridays–ANM, Saturdays–Matt',s:150},{l:'12–18 Jan',a:'Schedule, Dimitri Sakha',s:121},{l:'19–25 Jan',a:'Schedule Cherry on Pop, Fri–Cherry on Pop Alfred',s:120.15},{l:'26 Jan–01 Feb',a:'Schedule, Sat–Adeen & Joseph, Fri–Cherry on Pop',s:178.18}]},
-    feb:{t:473.32,w:[{l:'01–08 Feb',a:"ANM–Cherry on Pop, ED'N'RAY",s:80.32},{l:'09–15 Feb',a:'Sat–Adeen, Antonio–Cherry on Pop',s:150},{l:'16–22 Feb',a:'Adeen–Cherry on Pop, Sat–Rayan',s:145},{l:'23–28 Feb',a:'Adeen–Cherry on Pop, Sat–Matt',s:98}]},
-    mar:{t:412.95,w:[{l:'01–08 Mar',a:'Sat–Antonio, Nic–Cherry on Pop',s:113},{l:'09–15 Mar',a:"Sat–Rayan, ED'N'RAY–Cherry on Pop",s:150},{l:'16–22 Mar',a:'Fri–Cherry on Pop (Nic x Adeen), Sat–Rayan',s:149.95}]},
-    apr:{t:447.24,w:[{l:'01–05 Apr',a:'Sun–Rayan & Antonio',s:75},{l:'06–12 Apr',a:'Thu–Nic Merheb, Sat–Rayan',s:174.91},{l:'13–19 Apr',a:"Sat–ED'N'RAY",s:74.99},{l:'20–26 Apr',a:'Fri–Jom & Terry',s:75},{l:'27–30 Apr',a:'Sat–Antonio & Zakh',s:47.34}]},
-    may:{t:178.10,w:[{l:'01–03 May',a:'Sat–Antonio & Zakh carry-over',s:27.60},{l:'11–17 May',a:"Fri–CEE & Alfred, Sat–ED'N'RAY",s:149.43},{l:'18–24 May',a:"Fri–ED'N'RAY",s:1.07}]},
-    jun:{t:276.94,w:[{l:'08–14 Jun',a:'Thu – Nic Merheb, Sat – Matt Merheb',s:129.99},{l:'15–21 Jun',a:'Schedule – 20 Jun',s:99.93},{l:'22–28 Jun',a:'Fri – Ruma – 26 Jun',s:47.02}]},
-    jul:{t:197.31,w:[{l:'01–05 Jul',a:'Saturdays',s:68.32},{l:'06–12 Jul',a:'Saturdays',s:0.28},{l:'13–19 Jul',a:'Saturdays',s:128.71}]},
-  }},
   mez:{name:'La Mezcaleria',c:'#cb4335',months:{
     jan:{t:1350.69,w:[{l:'01–04 Jan',a:'Ladies Night, Mondays, Tuesdays, Sundays',s:119},{l:'05–11 Jan',a:'Ladies Night, Mondays, Tuesdays, Sundays',s:288},{l:'12–18 Jan',a:'Ladies Night, Mondays, Tuesdays, Sundays',s:323},{l:'19–25 Jan',a:'Mon–Tapa Vida, Sun–Mekhiko, Wed–Ladies Night, Tue–Lemone, Mez Night',s:390.89},{l:'26 Jan–01 Feb',a:'Mon–Tapa Vida, Sun–Mehiko, Wed–Ladies Night, Tue–Lemone, Mez Night',s:229.80}]},
     feb:{t:1134,w:[{l:'01–08 Feb',a:'Thurs–Messriya, Mez Night, Sun–Mehiko, Mon–Tapa Vida, Tue–Lemone, Wed–Ladies Night',s:567},{l:'09–15 Feb',a:'Thurs–Messriya, Mez Night, Sun–Mehiko, Mon–Tapa Vida, Tue–Lemone, Wed–Ladies Night',s:285},{l:'16–22 Feb',a:'Thurs–Messriya, Mez Night, Sun–Mehiko',s:187},{l:'23–28 Feb',a:'Thurs–Messriya, Mez Night, Sun–Mehiko',s:95}]},
@@ -1749,12 +1427,6 @@ const MS={
     oct:{t:981.31,w:[{l:'01–04 Oct',a:'Wed–Ladies Night, Dimanche au Port – Brunch, Thursdays, Tuesdays, Weekend',s:166.22},{l:'05–11 Oct',a:'Wed–Ladies Night, Weekend, Dimanche au Port – Brunch, Thursdays, Tuesdays',s:288.51},{l:'12–18 Oct',a:'Weekend, Wed–Ladies Night, Thursdays, Dimanche au Port – Brunch',s:266.00},{l:'19–25 Oct',a:'Weekend, Wed–Ladies Night, Dimanche au Port – Brunch, Thursdays',s:250.73},{l:'26 Oct–01 Nov',a:'Weekend, Wed–Ladies Night, Dimanche au Port – Brunch, Thursdays',s:9.85}]},
     nov:{t:360.96,w:[{l:'02–08 Nov',a:'Dimanche au Port – Brunch',s:48.2},{l:'09–15 Nov',a:'Dimanche au Port – Brunch, Opening, Thursdays – Jeudi en Live',s:312.76}]},
   }},
-  bdpb:{name:'BDP Beach',c:'#0e6655',months:{
-    may:{t:249.92,w:[{l:'01–31 May',a:'Opening – 23 May 2026 (general)',s:249.92}]},
-    jun:{t:1525.72,w:[{l:'08–14 Jun',a:'Generic, Le Bleu D\'Athene, Dolce Far Niente, Amazonia, Ete D\'Azure, Night Dinners',s:240.05},{l:'15–21 Jun',a:'Generic, Le Bleu D\'Athene, Dolce Far Niente, Amazonia, Ete D\'Azure, Night Dinners',s:616.65},{l:'22–28 Jun',a:'Generic, Dolce Far Niente, Amazonia, Ete D\'Azure, Night Dinners',s:581.99},{l:'29–30 Jun',a:'Generic, Dolce Far Niente, Amazonia, Ete D\'Azure, Night Dinners',s:87.03}]},
-    jul:{t:1653.31,w:[{l:'01–05 Jul',a:'Night Dinners, Dolce Far Niente, Amazonia, Ete D\'Azure, Generic, Greek Night',s:306.94},{l:'06–12 Jul',a:'Night Dinners, Dolce Far Niente, Amazonia, Ete D\'Azure, Generic, Greek Night',s:355.17},{l:'13–19 Jul',a:'Night Dinners, Dolce Far Niente, Amazonia, Ete D\'Azure, Generic, Greek Night',s:424.47},{l:'20–26 Jul',a:'Dolce Far Niente, Amazonia, Ete D\'Azure, Generic, Greek Night',s:356.70},{l:'27–31 Jul',a:'Dolce Far Niente, Amazonia, Ete D\'Azure, Generic, Greek Night',s:210.03}]},
-    aug:{t:1137.23,w:[{l:'01–02 Aug',a:'No spend',s:0},{l:'03–09 Aug',a:'Ete D\'Azure, Amazonia, Greek Night, Dolce Far Niente, Generic',s:296.64},{l:'10–16 Aug',a:'Generic, Dolce Far Niente, Amazonia, Greek Night, Ete D\'Azure',s:313.74},{l:'17–23 Aug',a:'Greek Night, Dolce Far Niente, Generic, Ete D\'Azure, Amazonia',s:286.83},{l:'24–30 Aug',a:'Generic, Dolce Far Niente, Greek Night, Amazonia, Ete D\'Azure',s:240.02}]},
-  }},
   gym:{name:'For Gym',c:'#1e8449',months:{
     jan:{t:554.84,w:[{l:'12–18 Jan',a:'Generic, Classes, Dietitian, PT',s:189},{l:'19–25 Jan',a:'Generic, Classes, Dietitian, PT',s:189},{l:'26 Jan–01 Feb',a:'Generic, Classes, Dietitian, PT',s:176.84}]},
     feb:{t:574,w:[{l:'01–08 Feb',a:'Generic, Classes, PT',s:96},{l:'09–15 Feb',a:'Generic, Classes, PT',s:141},{l:'16–22 Feb',a:'Generic, Classes, PT',s:241},{l:'23–28 Feb',a:'Generic, Classes, PT',s:96}]},
@@ -1768,35 +1440,15 @@ const MS={
     oct:{t:513.77,w:[{l:'01–04 Oct',a:'Generic, Classes',s:40.66},{l:'05–11 Oct',a:'Generic, Classes',s:87.80},{l:'12–18 Oct',a:'PT, Generic, Classes',s:145.47},{l:'19–25 Oct',a:'Generic, Classes, PT, Halloween',s:144.75},{l:'26 Oct–01 Nov',a:'Generic, Classes, Halloween',s:95.09}]},
     nov:{t:177.15,w:[{l:'02–08 Nov',a:'Generic, Classes',s:86.72},{l:'09–15 Nov',a:'Generic, Classes',s:90.43}]},
   }},
-  caprice:{name:'Caprice',c:'#b7950b',months:{
-    feb:{t:200,w:[{l:'01–08 Feb',a:'Michel Kazzi',s:112},{l:'09–15 Feb',a:'Michel Kazzi',s:88}]},
-  }},
-  irism:{name:'Iris Marassi',c:'#a04000',months:{
-    jul:{t:599.83,w:[{l:'01–05 Jul',a:'Opening – 25 Jul (Egypt), Opening – 25 Jul (GCC)',s:91.52},{l:'06–12 Jul',a:'Opening – 25 Jul (Egypt), Opening – 25 Jul (GCC), Awareness – 18 Jul (GCC), Awareness – 18 Jul (Egypt)',s:96.31},{l:'13–19 Jul',a:'Awareness – 18 Jul (GCC), Awareness – 18 Jul (Egypt), Sounds of Iris – 25 Jul (GCC), Sounds of Iris – 25 Jul (Egypt)',s:227.22},{l:'20–26 Jul',a:'Sounds of Iris – 25 Jul (GCC), Sounds of Iris – 25 Jul (Egypt)',s:184.78}]},
-    aug:{t:1227.55,w:[{l:'27–31 Jul',a:'Sounds of Iris – 01 Aug (Egypt & GCC), Ambiance (Egypt & GCC), Generic (Egypt), Sounds of Iris Aug (Egypt & GCC)',s:152.95},{l:'01–02 Aug',a:'Sounds of Iris (Egypt & GCC), Generic Egypt, Ambiance (Egypt & GCC)',s:78.52},{l:'03–09 Aug',a:'Generic Egypt, Ambiance (Egypt & GCC), F&B Experience Egypt, Sounds of Iris (Egypt & GCC)',s:242.62},{l:'10–16 Aug',a:'Sounds of Iris (Egypt & GCC), F&B Experience Egypt, Generic Egypt, Ambiance (Egypt & GCC)',s:349.06},{l:'17–23 Aug',a:'Generic Egypt, Ambiance (Egypt & GCC), F&B Experience Egypt',s:217.35},{l:'24–30 Aug',a:'Generic Egypt, F&B Experience Egypt, Ambiance (Egypt & GCC)',s:187.05}]},
-    sep:{t:99.89,w:[{l:'01–06 Sep',a:'F&B Experience Egypt, Ambiance Egypt',s:99.89}]},
-  }},
-  random:{name:'Random Beirut',c:'#6d4c8c',months:{
-    jul:{t:398.85,w:[{l:'06–12 Jul',a:'World Cup Final – 19 Jul',s:57.61},{l:'13–19 Jul',a:'World Cup Final – 19 Jul',s:341.24}]},
-  }},
-  hr:{name:'Recruitment HR',c:'#2e4057',months:{
-    may:{t:299.95,w:[{l:'11–17 May',a:'Addmind Jobs – 25 May, Addmind Jobs – 18 May',s:186.52},{l:'18–24 May',a:'Addmind Jobs – 25 May, Addmind Jobs – 18 May',s:108.16},{l:'25–31 May',a:'Addmind Jobs – 25 May',s:5.27}]},
-  }},
 };
 const MNO=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov'];
 // All venues with spend data (includes Caprice which is spend-only)
 const MS_VENUES=[
   {id:'clap',   name:'CLAP',           c:'#2471a3'},
   {id:'iris',   name:'Iris',           c:'#7d3c98'},
-  {id:'irism',  name:'Iris Marassi',   c:'#a04000'},
-  {id:'yamas',  name:'Yamas',          c:'#117a65'},
   {id:'mez',    name:'La Mezcaleria',  c:'#cb4335'},
   {id:'bdp',    name:'BDP Beirut',     c:'#1a5276'},
-  {id:'bdpb',   name:'BDP Beach',      c:'#0e6655'},
   {id:'gym',    name:'For Gym',        c:'#1e8449'},
-  {id:'random', name:'Random Beirut',  c:'#6d4c8c'},
-  {id:'caprice',name:'Caprice',        c:'#b7950b'},
-  {id:'hr',     name:'Recruitment HR', c:'#2e4057'},
 ];
 const MNL={jan:'January 2026',feb:'February 2026',mar:'March 2026',apr:'April 2026',may:'May 2026',jun:'June 2026',jul:'July 2026',aug:'August 2026',sep:'September 2026',oct:'October 2026',nov:'November 2026 (partial)'};
 
@@ -1902,7 +1554,6 @@ function renderPerf(){
   const tConv=V.reduce((a,v)=>a+sConv(v.id),0);
   const tCalls=V.reduce((a,v)=>a+sCalls(v.id),0);
   const tProf=V.reduce((a,v)=>a+sPV(v.id),0);
-  const tHR=aggW(SEL,'hr','cl');
   const mS=Math.max(...V.map(v=>sD(v.id,'sp')),1),mR=Math.max(...V.map(v=>sD(v.id,'re')),1);
   const sBars=V.map(v=>{const s=sD(v.id,'sp');return`<div class="brow"><div class="blbl">${v.name}</div><div class="btrack"><div class="bfill" style="width:${((s/mS)*100).toFixed(1)}%;background:${v.c}28;border-right:${s?3:1}px solid ${v.c}${s?'':'44'};"></div></div><div class="bnum" style="color:${s?v.c:'var(--t3)'};">${s?f$(s,0):'$0'}</div></div>`;}).join('');
   const rBars=V.map(v=>{const r=sD(v.id,'re');return`<div class="brow"><div class="blbl">${v.name}</div><div class="btrack"><div class="bfill" style="width:${((r/mR)*100).toFixed(1)}%;background:${v.c}28;border-right:${r?3:1}px solid ${v.c}${r?'':'44'};"></div></div><div class="bnum" style="color:${r?v.c:'var(--t3)'};">${r?fK(r):'0'}</div></div>`;}).join('');
@@ -1911,14 +1562,13 @@ function renderPerf(){
     const pv=v.id==='gym'?rs:sPV(v.id);
     const ads=getAds(SEL,v.id),isO=!!EXP[v.id];
     const main=`<tr><td><span class="vc"><span class="vdot" style="background:${v.c};"></span>${v.name}</span></td><td>${s?f2(s):'$0'}</td><td>${r?fK(r):'0'}</td><td>${i?fN(i):'0'}</td><td>${cl?fN(cl):'0'}</td><td>${sConv(v.id)?fN(sConv(v.id)):'0'}</td><td>${sCalls(v.id)?fN(sCalls(v.id)):'0'}</td><td>${pv?fN(pv):'0'}</td>
-      <td>${v.id==='hr'&&cl?fN(cl):'0'}</td>
       <td style="text-align:center;padding:6px;">${ads.length?`<span class="tog${isO?' open':''}" onclick="togE('${v.id}',event)">${isO?'▲':'▼'}</span>`:'<span class="tna">—</span>'}</td></tr>`;
     if(!isO||!ads.length)return[main];
     const aR=ads.map(a=>`<tr class="ads-row"><td>${a.n}</td><td>${a.sp?f2(a.sp):'—'}</td><td>${a.re?fK(a.re):'—'}</td><td>${a.im?fN(a.im):'—'}</td><td>${a.cl?fN(a.cl):'—'}</td><td>${a.r?fN(a.r)+(sCalls(v.id)?' <span style="color:var(--t3);font-size:10px;">(calls)</span>':''):(a.pv?fN(a.pv)+' <span style="color:var(--t3);font-size:10px;">(visits)</span>':'—')}</td><td style="text-align:left;white-space:normal;padding:7px 10px;">${a.note||''}</td></tr>`).join('');
     return[main,aR];
   }).join('');
   return`<div>
-    <div class="kg" style="grid-template-columns:repeat(8,1fr);">
+    <div class="kg" style="grid-template-columns:repeat(7,1fr);">
       <div class="kc"><div class="kl">Amount Spent</div><div class="kv">${tS?f$(tS,0):'—'}</div><div class="ks">${sLbl()}</div></div>
       <div class="kc"><div class="kl">Reach</div><div class="kv ${!tR?'na':''}">${tR?fK(tR):'—'}</div><div class="ks">Unique accounts</div></div>
       <div class="kc"><div class="kl">Impressions</div><div class="kv ${!tI?'na':''}">${tI?fK(tI):'—'}</div><div class="ks">Total ad views</div></div>
@@ -1926,7 +1576,6 @@ function renderPerf(){
       <div class="kc"><div class="kl">Conv. Started</div><div class="kv ${!tConv?'na':''}">${tConv?fN(tConv):'—'}</div><div class="ks">Messaging conversations</div></div>
       <div class="kc"><div class="kl">Calls</div><div class="kv ${!tCalls?'na':''}">${tCalls?fN(tCalls):'—'}</div><div class="ks">Click-to-call</div></div>
       <div class="kc"><div class="kl">Profile Visits</div><div class="kv ${!tProf?'na':''}">${tProf?fN(tProf):'—'}</div><div class="ks">Instagram profile visits</div></div>
-      <div class="kc"><div class="kl">HR Link Clicks</div><div class="kv ${!tHR?'na':''}">${tHR?fN(tHR):'—'}</div><div class="ks">Recruitment clicks</div></div>
     </div>
     <div class="g2">
       <div class="panel"><div class="pttl">Amount Spent — by Venue</div><div class="bars">${sBars}</div></div>
@@ -1935,9 +1584,9 @@ function renderPerf(){
     <div class="sec"><h2>All Venues — Performance Table</h2><span class="secn">▼ expand ad-set breakdown &amp; analysis</span></div>
     <div class="panel" style="padding:0;overflow:hidden;margin-bottom:18px;">
       <table class="dt">
-        <thead><tr><th style="text-align:left;min-width:130px;">Venue</th><th>Spent</th><th>Reach</th><th>Impressions</th><th>Link Clicks</th><th>Conv. Started</th><th>Calls</th><th>Profile Visits</th><th>HR Clicks</th><th class="thc"></th></tr></thead>
+        <thead><tr><th style="text-align:left;min-width:130px;">Venue</th><th>Spent</th><th>Reach</th><th>Impressions</th><th>Link Clicks</th><th>Conv. Started</th><th>Calls</th><th>Profile Visits</th><th class="thc"></th></tr></thead>
         <tbody>${trows}</tbody>
-        <tfoot><tr><td>TOTALS</td><td>${tS?f2(tS):'—'}</td><td>${tR?fK(tR):'—'}</td><td>${tI?fK(tI):'—'}</td><td>${tCl?fN(tCl):'—'}</td><td>${tConv?fN(tConv):'—'}</td><td>${tCalls?fN(tCalls):'—'}</td><td>${tProf?fN(tProf):'—'}</td><td>${tHR?fN(tHR):'—'}</td><td></td></tr></tfoot>
+        <tfoot><tr><td>TOTALS</td><td>${tS?f2(tS):'—'}</td><td>${tR?fK(tR):'—'}</td><td>${tI?fK(tI):'—'}</td><td>${tCl?fN(tCl):'—'}</td><td>${tConv?fN(tConv):'—'}</td><td>${tCalls?fN(tCalls):'—'}</td><td>${tProf?fN(tProf):'—'}</td><td></td></tr></tfoot>
       </table>
     </div>
     <div class="footer"><span>Period: ${sLbl()}</span><span>⚡ Addmind Beirut — Meta Ads</span></div>
