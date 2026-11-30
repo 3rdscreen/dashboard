@@ -607,8 +607,8 @@
         stat("CPC",money(cpc),"per click")+
         stat("Reservations",int(c.res),"SevenRooms successful checkout")+
         stat("Cost / conversion",c.conv?money(c.spend/c.conv):"—","spend ÷ "+int(c.conv)+" conversions")+
-        stat("Directions",int(c.srm),c.srm?money(c.spend/c.srm)+" each":"none")+
-        stat("Click to call",int(c.call),c.call?money(c.spend/c.call)+" each":"none");
+        (c.srm?stat("Directions",int(c.srm),money(c.spend/c.srm)+" each"):"")+
+        (c.call?stat("Click to call",int(c.call),money(c.spend/c.call)+" each"):"");
       var kw="";
       if(c.key==="sem"&&KEYWORDS&&KEYWORDS.length){
         var krows=KEYWORDS.slice().sort(function(x,y){ return (y.res-x.res)||(y.srm-x.srm); })
