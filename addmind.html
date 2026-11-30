@@ -40,7 +40,7 @@ html,body{height:100%;font-family:'Calibri',Calibri,Candara,Geneva,Tahoma,sans-s
 .cal-btn .cl{flex:1;font-weight:500;overflow:hidden;text-overflow:ellipsis;}
 .cal-btn .ca{font-size:8px;color:var(--t3);transition:transform .15s;}
 .cal-btn .ca.up{transform:rotate(180deg);}
-.cal-dd{display:none;position:absolute;top:calc(100% + 6px);right:0;background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);box-shadow:0 10px 36px rgba(0,0,0,.13);z-index:400;width:540px;max-width:calc(100vw - 24px);max-height:calc(100vh - 90px);overflow:hidden;flex-direction:column;}
+.cal-dd{display:none;position:absolute;top:calc(100% + 6px);right:0;background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);box-shadow:0 10px 36px rgba(0,0,0,.13);z-index:400;width:338px;max-width:calc(100vw - 24px);max-height:calc(100vh - 90px);overflow:hidden;flex-direction:column;}
 .qtag{font-weight:600;color:var(--text);}
 .qsub{color:var(--t3);font-size:11px;margin-left:4px;}
 .qas td{background:#f1f0ec;font-weight:700;color:var(--text);text-align:left !important;padding:10px 14px !important;font-size:12.5px;}
@@ -64,24 +64,33 @@ html,body{height:100%;font-family:'Calibri',Calibri,Candara,Geneva,Tahoma,sans-s
 .qnote{font-size:11.5px;color:var(--t3);padding:9px 14px;border-top:1px solid var(--borderl);background:#fafaf8;}
 .cal-dd.open{display:flex;}
 @media(max-width:700px){.cal-dd{position:fixed;left:12px;right:12px;top:60px;width:auto;max-width:none;}}
-.cal-scroll{overflow-y:auto;flex:1;}
-.cal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));padding:14px 12px 6px;}
-.cal-col{padding:4px 10px 10px;}
-.cal-col+.cal-col{border-left:1px solid var(--borderl);}
-.cal-mhd{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;padding-bottom:6px;border-bottom:1px solid var(--borderl);}
-.cal-mname{font-size:9.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--text);}
-.cal-mbtn{font-size:9px;padding:2px 7px;border-radius:4px;border:1px solid var(--border);background:var(--bg);color:var(--t2);cursor:pointer;font-family:inherit;transition:all .12s;white-space:nowrap;}
-.cal-mbtn:hover:not(:disabled){background:var(--border);}
-.cal-mbtn.msel{background:var(--text);color:#fff;border-color:var(--text);}
-.cal-mbtn:disabled{opacity:.25;cursor:default;}
-.cal-wbtn{display:block;width:100%;text-align:left;padding:5px 8px;border-radius:5px;border:1px solid transparent;background:transparent;font-family:inherit;font-size:10.5px;color:var(--t2);cursor:pointer;transition:all .12s;margin-bottom:3px;}
-.cal-wbtn:hover:not(:disabled){background:var(--bg);border-color:var(--border);}
-.cal-wbtn.wsel{background:var(--text);color:#fff;}
-.cal-wbtn:disabled{opacity:.22;cursor:default;}
-.cal-bar{border-top:1px solid var(--border);padding:9px 14px;display:flex;align-items:center;justify-content:space-between;background:#fafaf8;flex-shrink:0;}
-.cal-sum{font-size:12px;color:var(--t2);font-weight:500;}
-.cal-clr{font-size:11.5px;color:var(--t3);cursor:pointer;border:none;background:none;font-family:inherit;padding:4px 8px;border-radius:4px;}
-.cal-clr:hover{background:var(--bg);}
+.cal-scroll{padding:15px 15px 6px;}
+.cal-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;}
+.cal-nav .cal-mt{font-size:14.5px;font-weight:700;color:var(--text);letter-spacing:.2px;}
+.cal-arw{width:30px;height:30px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--border);border-radius:7px;background:var(--white);color:var(--t2);cursor:pointer;font-size:15px;line-height:1;font-family:inherit;transition:all .12s;}
+.cal-arw:hover:not(:disabled){border-color:var(--text);color:var(--text);}
+.cal-arw:disabled{opacity:.3;cursor:default;}
+.cal-dow{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:7px;}
+.cal-dow span{text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--t3);}
+.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;}
+.cal-day{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:12.5px;color:var(--text);border:none;background:var(--bbg);border-radius:7px;cursor:pointer;font-family:inherit;transition:background .1s,color .1s;padding:0;}
+.cal-day:hover:not(:disabled):not(.d-on){background:#cfe3f7;}
+.cal-day.d-off{background:transparent;cursor:default;}
+.cal-day:disabled{background:transparent;color:#c9c9c4;cursor:default;}
+.cal-day.d-rng{background:#d3e4f6;border-radius:0;}
+.cal-day.d-on{background:var(--text);color:#fff;font-weight:600;}
+.cal-day.d-on.d-s{border-radius:7px 0 0 7px;}
+.cal-day.d-on.d-e{border-radius:0 7px 7px 0;}
+.cal-day.d-on.d-se{border-radius:7px;}
+.cal-bar{border-top:1px solid var(--border);padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fafaf8;flex-shrink:0;}
+.cal-hint{font-size:11.5px;color:var(--t2);font-weight:500;line-height:1.3;}
+.cal-acts{display:flex;gap:8px;flex-shrink:0;}
+.cal-cancel,.cal-apply{font-size:12px;font-family:inherit;padding:7px 15px;border-radius:7px;cursor:pointer;font-weight:600;transition:all .12s;}
+.cal-cancel{border:1.5px solid var(--border);background:var(--white);color:var(--t2);}
+.cal-cancel:hover{border-color:var(--text);color:var(--text);}
+.cal-apply{border:1.5px solid var(--text);background:var(--text);color:#fff;}
+.cal-apply:hover:not(:disabled){opacity:.85;}
+.cal-apply:disabled{opacity:.35;cursor:default;}
 /* Tabs */
 .tabs{display:flex;gap:1px;background:var(--bg);border:1.5px solid var(--border);border-radius:6px;padding:2px;flex-shrink:0;}
 .tab{padding:5px 13px;border-radius:4px;font-size:11.5px;cursor:pointer;color:var(--t2);white-space:nowrap;transition:all .12s;}
@@ -217,8 +226,12 @@ html,body{height:100%;font-family:'Calibri',Calibri,Candara,Geneva,Tahoma,sans-s
     <div class="cal-wrap" id="cW">
       <div class="cal-btn" id="cB"><span class="ci">📅</span><span class="cl" id="cL">23 – 31 Mar 2026</span><span class="ca" id="cA">▼</span></div>
       <div class="cal-dd" id="cD">
-        <div class="cal-scroll"><div class="cal-grid" id="cG"></div></div>
-        <div class="cal-bar"><button class="cal-clr" onclick="calReset()">Reset</button><span class="cal-sum" id="cS">1 week selected</span></div>
+        <div class="cal-scroll">
+          <div class="cal-nav"><button class="cal-arw" id="cPrev" onclick="calMonth(-1)">‹</button><span class="cal-mt" id="cMT">November 2026</span><button class="cal-arw" id="cNext" onclick="calMonth(1)">›</button></div>
+          <div class="cal-dow"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+          <div class="cal-days" id="cDays"></div>
+        </div>
+        <div class="cal-bar"><span class="cal-hint" id="cS">Click a start date, then an end date</span><div class="cal-acts"><button class="cal-cancel" onclick="calCancel()">Cancel</button><button class="cal-apply" id="cApply" onclick="calApply()">Apply</button></div></div>
       </div>
     </div>
     <div class="tabs">
@@ -1533,12 +1546,38 @@ let QSIDE=false,QV=false,DV=false,AV=false;
 let VIEW='all',TAB='perf',SEL=[WK[0].id],SEL_M=null,EXP={},SEX={};
 const sD=(vid,k)=>aggW(SEL,vid,k);
 const sAll=k=>aggAll(SEL,k);
-function sLbl(){
-  if(SEL_M){const mo=CAL.find(x=>x.mk===SEL_M);return mo?mo.m+' 2026':'Month';}
-  if(!SEL.length)return 'No period selected';
-  if(SEL.length===1){const w=WK.find(x=>x.id===SEL[0]);return w?w.label:'—';}
-  return SEL.length+' weeks selected';
+const MON={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DAYMS=86400000;
+const dOnly=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+function parseWeekRange(label){
+  // "23 – 30 Nov 2026" | "26 Oct – 01 Nov 2026" | "09 – 15 Mar 2026"
+  const parts=label.split(/\s[–-]\s/);
+  const yr=+((label.match(/(\d{4})/)||[])[1]||new Date().getFullYear());
+  const rt=parts[1].trim().split(/\s+/);           // [DD, Mon, YYYY]
+  const em=MON[rt[1]], ed=+rt[0];
+  const lt=parts[0].trim().split(/\s+/);            // [DD] or [DD, Mon]
+  const sd=+lt[0], sm=(lt[1]!==undefined)?MON[lt[1]]:em;
+  let sy=yr; if(sm>em) sy=yr-1;                     // Dec→Jan rollover
+  return {s:new Date(sy,sm,sd), e:new Date(yr,em,ed)};
 }
+const WRANGE={}; WK.forEach(w=>{WRANGE[w.id]=parseWeekRange(w.label);});
+let DMIN=null,DMAX=null;
+WK.forEach(w=>{const r=WRANGE[w.id];if(!DMIN||r.s<DMIN)DMIN=r.s;if(!DMAX||r.e>DMAX)DMAX=r.e;});
+function dayCovered(d){const t=dOnly(d).getTime();return WK.some(w=>{const r=WRANGE[w.id];return t>=dOnly(r.s).getTime()&&t<=dOnly(r.e).getTime();});}
+function weeksInRange(a,b){const s=dOnly(a<b?a:b).getTime(),e=dOnly(a<b?b:a).getTime();return WK.filter(w=>{const r=WRANGE[w.id];return dOnly(r.s).getTime()<=e&&dOnly(r.e).getTime()>=s;}).map(w=>w.id);}
+function fmtRange(a,b){
+  if(!a)return'—';
+  const [s,e]=(b&&b<a)?[b,a]:[a,b||a];
+  const sy=s.getFullYear(),ey=e.getFullYear(),M=m=>MN[m].slice(0,3);
+  if(dOnly(s).getTime()===dOnly(e).getTime())return`${s.getDate()} ${M(s.getMonth())} ${sy}`;
+  if(s.getMonth()===e.getMonth()&&sy===ey)return`${s.getDate()} – ${e.getDate()} ${M(e.getMonth())} ${ey}`;
+  if(sy===ey)return`${s.getDate()} ${M(s.getMonth())} – ${e.getDate()} ${M(e.getMonth())} ${ey}`;
+  return`${s.getDate()} ${M(s.getMonth())} ${sy} – ${e.getDate()} ${M(e.getMonth())} ${ey}`;
+}
+let calY,calM,pStart=null,pEnd=null,rStart=null,rEnd=null;
+function syncCalView(){const base=rEnd||rStart||DMAX;calY=base.getFullYear();calM=base.getMonth();}
+function sLbl(){return rStart?fmtRange(rStart,rEnd):'—';}
 
 // Calendar — only closes via button or outside click
 let calOpen=false;
@@ -1546,7 +1585,7 @@ document.getElementById('cB').addEventListener('click',e=>{
   e.stopPropagation();
   calOpen=!calOpen;
   document.getElementById('cD').classList.toggle('open',calOpen);
-  if(calOpen){const sel=document.querySelector('#cG .wsel');if(sel){const sc=document.querySelector('.cal-scroll');sc.scrollTop=Math.max(0,sel.offsetTop-sc.clientHeight/2);}}
+  if(calOpen){pStart=rStart;pEnd=rEnd;syncCalView();renderCal();}
   document.getElementById('cA').classList.toggle('up',calOpen);
 });
 document.addEventListener('click',e=>{
@@ -1556,28 +1595,45 @@ document.addEventListener('click',e=>{
 });
 document.getElementById('cW').addEventListener('click',e=>e.stopPropagation());
 
-function buildCal(){
-  document.getElementById('cG').innerHTML=CAL.map(mo=>{
-    const wD=mo.wks.filter(w=>w.id&&WK.find(x=>x.id===w.id));
-    const canM=mo.mk&&(wD.length>0||V.some(v=>MS[v.id]?.months?.[mo.mk]));
-    const mSel=SEL_M===mo.mk;
-    const mBtn=mo.mk?`<button class="cal-mbtn${mSel?' msel':''}" ${!canM?'disabled':''} onclick="pickM('${mo.mk}')">${mSel?'✓':''} Month</button>`:'';
-    const wBtns=mo.wks.map(wk=>{
-      const has=!!(wk.id&&WK.find(x=>x.id===wk.id));
-      const sel=SEL.includes(wk.id);
-      return`<button class="cal-wbtn${sel?' wsel':''}" ${!has?'disabled':''} ${has?`onclick="pickW('${wk.id}')"`:''}>${wk.l}</button>`;
-    }).join('');
-    return`<div class="cal-col"><div class="cal-mhd"><span class="cal-mname">${mo.m}</span>${mBtn}</div>${wBtns}</div>`;
-  }).join('');
-  const s=document.getElementById('cS');
-  if(SEL_M){const mo=CAL.find(x=>x.mk===SEL_M);s.textContent=(mo?.m||'Month')+' 2026 selected';}
-  else if(SEL.length){s.textContent=SEL.length+' week'+(SEL.length>1?'s':'')+' selected';}
-  else s.textContent='Nothing selected';
+function renderCal(){
+  document.getElementById('cMT').textContent=`${MN[calM]} ${calY}`;
+  const lead=new Date(calY,calM,1).getDay(), dim=new Date(calY,calM+1,0).getDate();
+  const pa=pStart?(pEnd&&pEnd<pStart?pEnd:pStart):null;
+  const pb=pStart?(pEnd?(pEnd<pStart?pStart:pEnd):pStart):null;
+  let cells='';
+  for(let i=0;i<lead;i++)cells+='<button class="cal-day d-off" disabled></button>';
+  for(let d=1;d<=dim;d++){
+    const dt=new Date(calY,calM,d), t=dt.getTime(), cov=dayCovered(dt);
+    let cls='cal-day';
+    if(pa){
+      const ta=dOnly(pa).getTime(), tb=dOnly(pb).getTime();
+      const s=(t===ta), e=(t===tb);
+      if(s||e){cls+=' d-on'+((s&&e)?' d-se':s?' d-s':' d-e');}
+      else if(t>ta&&t<tb)cls+=' d-rng';
+    }
+    cells+=`<button class="${cls}" ${cov?`onclick="calPick(${calY},${calM},${d})"`:'disabled'}>${d}</button>`;
+  }
+  document.getElementById('cDays').innerHTML=cells;
+  document.getElementById('cPrev').disabled=(calY<DMIN.getFullYear()||(calY===DMIN.getFullYear()&&calM<=DMIN.getMonth()));
+  document.getElementById('cNext').disabled=(calY>DMAX.getFullYear()||(calY===DMAX.getFullYear()&&calM>=DMAX.getMonth()));
+  const hint=document.getElementById('cS'), ap=document.getElementById('cApply');
+  if(!pStart){hint.textContent='Click a start date, then an end date';ap.disabled=true;}
+  else if(!pEnd){hint.textContent='Now select an end date';ap.disabled=true;}
+  else{hint.textContent=fmtRange(pStart,pEnd);ap.disabled=false;}
   document.getElementById('cL').textContent=sLbl();
 }
-function pickW(wid){SEL_M=null;const i=SEL.indexOf(wid);if(i>=0)SEL.splice(i,1);else SEL.push(wid);if(!SEL.length)SEL=[WK[0].id];EXP={};buildCal();render();}
-function pickM(mk){if(SEL_M===mk){SEL_M=null;SEL=[WK[0].id];}else{SEL_M=mk;const mo=CAL.find(x=>x.mk===mk);SEL=mo?mo.wks.filter(w=>w.id&&WK.find(x=>x.id===w.id)).map(w=>w.id):[];}EXP={};buildCal();render();}
-function calReset(){SEL_M=null;SEL=[WK[0].id];EXP={};buildCal();render();}
+function calPick(y,m,d){const dt=new Date(y,m,d);if(!pStart||(pStart&&pEnd)){pStart=dt;pEnd=null;}else{pEnd=dt;}renderCal();}
+function calMonth(dir){calM+=dir;if(calM<0){calM=11;calY--;}if(calM>11){calM=0;calY++;}renderCal();}
+function closeCal(){calOpen=false;document.getElementById('cD').classList.remove('open');document.getElementById('cA').classList.remove('up');}
+function calApply(){
+  if(!pStart||!pEnd)return;
+  const a=pStart<pEnd?pStart:pEnd, b=pStart<pEnd?pEnd:pStart;
+  const ids=weeksInRange(a,b);
+  if(ids.length){SEL=ids.slice();SEL_M=null;rStart=a;rEnd=b;EXP={};}
+  document.getElementById('cL').textContent=sLbl();
+  closeCal();render();
+}
+function calCancel(){pStart=rStart;pEnd=rEnd;syncCalView();closeCal();}
 
 function nav(id,el){VIEW=id;QV=false;DV=false;AV=false;EXP={};document.querySelectorAll('.sb-it').forEach(e=>e.classList.remove('on'));el.classList.add('on');const v=V.find(x=>x.id===id);document.getElementById('tbt').textContent=v?v.name+' — Performance':'All Venues — Overview';render();}
 function qnav(id,el){VIEW=id;QV=true;DV=false;AV=false;EXP={};document.querySelectorAll('.sb-it').forEach(e=>e.classList.remove('on'));el.classList.add('on');const v=V.find(x=>x.id===id);document.getElementById('tbt').textContent=v.name+' — Ads Quality';render();}
@@ -1817,7 +1873,8 @@ function render(){
   else h=renderVenue(VIEW);
   document.getElementById('cnt').innerHTML=h;
 }
-buildCal();render();
+(function initCal(){const r=WRANGE[SEL[0]];if(r){rStart=r.s;rEnd=r.e;}pStart=rStart;pEnd=rEnd;syncCalView();renderCal();})();
+render();
 </script>
 </body>
 </html>
