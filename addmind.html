@@ -1677,7 +1677,7 @@ function render(){
   else h=renderVenue(VIEW);
   document.getElementById('cnt').innerHTML=h;
 }
-(function initCal(){const r=WRANGE[SEL[0]];if(r){rStart=r.s;rEnd=r.e;}pStart=rStart;pEnd=rEnd;syncCalView();renderCal();})();
+(function initCal(){const mStart=new Date(DMAX.getFullYear(),DMAX.getMonth(),1),mEnd=DMAX;const ids=weeksInRange(mStart,mEnd);if(ids.length){SEL=ids;rStart=mStart;rEnd=mEnd;}else{const r=WRANGE[SEL[0]];if(r){rStart=r.s;rEnd=r.e;}}pStart=rStart;pEnd=rEnd;syncCalView();renderCal();})();
 render();
 </script>
 </body>
