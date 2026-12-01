@@ -1471,16 +1471,17 @@ function renderPerf(){
   const mS=Math.max(...V.map(v=>sD(v.id,'sp')),1),mR=Math.max(...V.map(v=>sD(v.id,'re')),1);
   const Vsort=[...V].sort((a,b)=>sD(b.id,'sp')-sD(a.id,'sp'));
   const showC=tConv>0,showK=tCalls>0,showP=tProf>0,kgN=4+[showC,showK,showP].filter(Boolean).length;
+  const tPVshown=Vsort.reduce((x,v)=>{const p=v.id==='gym'?sD(v.id,'r'):sPV(v.id);return x+(p||sD(v.id,'cl'));},0);
   const sBars=Vsort.map(v=>{const s=sD(v.id,'sp');return`<div class="brow"><div class="blbl">${v.name}</div><div class="btrack"><div class="bfill" style="width:${((s/mS)*100).toFixed(1)}%;background:${v.c}28;border-right:${s?3:1}px solid ${v.c}${s?'':'44'};"></div></div><div class="bnum" style="color:${s?v.c:'var(--t3)'};">${s?f$(s,0):'$0'}</div></div>`;}).join('');
   const rBars=Vsort.map(v=>{const r=sD(v.id,'re');return`<div class="brow"><div class="blbl">${v.name}</div><div class="btrack"><div class="bfill" style="width:${((r/mR)*100).toFixed(1)}%;background:${v.c}28;border-right:${r?3:1}px solid ${v.c}${r?'':'44'};"></div></div><div class="bnum" style="color:${r?v.c:'var(--t3)'};">${r?fK(r):'0'}</div></div>`;}).join('');
   const trows=Vsort.flatMap(v=>{
     const s=sD(v.id,'sp'),r=sD(v.id,'re'),i=sD(v.id,'im'),cl=sD(v.id,'cl'),rs=sD(v.id,'r');
     const pv=v.id==='gym'?rs:sPV(v.id);
     const ads=getAds(SEL,v.id),isO=!!EXP[v.id];
-    const main=`<tr><td><span class="vc"><span class="vdot" style="background:${v.c};"></span>${v.name}</span></td><td>${s?f2(s):'$0'}</td><td>${r?fK(r):'0'}</td><td>${i?fN(i):'0'}</td><td>${cl?fN(cl):'0'}</td>${showC?`<td>${sConv(v.id)?fN(sConv(v.id)):'0'}</td>`:''}${showK?`<td>${sCalls(v.id)?fN(sCalls(v.id)):'0'}</td>`:''}${showP?`<td>${pv?fN(pv):'0'}</td>`:''}
+    const main=`<tr><td><span class="vc"><span class="vdot" style="background:${v.c};"></span>${v.name}</span></td><td>${s?f2(s):'$0'}</td><td>${r?fK(r):'0'}</td><td>${i?fN(i):'0'}</td><td>${cl?fN(cl):'0'}</td>${showC?`<td>${sConv(v.id)?fN(sConv(v.id)):'0'}</td>`:''}${showK?`<td>${sCalls(v.id)?fN(sCalls(v.id)):'0'}</td>`:''}${showP?`<td>${pv?fN(pv):fN(cl)}</td>`:''}
       <td style="text-align:center;padding:6px;">${ads.length?`<span class="tog${isO?' open':''}" onclick="togE('${v.id}',event)">${isO?'▲':'▼'}</span>`:'<span class="tna">—</span>'}</td></tr>`;
     if(!isO||!ads.length)return[main];
-    const aR=ads.map(a=>`<tr class="ads-row"><td>${a.n}</td><td>${a.sp?f2(a.sp):'—'}</td><td>${a.re?fK(a.re):'—'}</td><td>${a.im?fN(a.im):'—'}</td><td>${a.cl?fN(a.cl):'—'}</td>${showC?`<td>${/WhatsApp/.test(a.n)&&a.r?fN(a.r):'—'}</td>`:''}${showK?`<td>${/Calls/.test(a.n)&&a.r?fN(a.r):'—'}</td>`:''}${showP?`<td>${v.id==='gym'?(a.r?fN(a.r):'—'):(a.pv?fN(a.pv):'—')}</td>`:''}<td style="text-align:left;white-space:normal;padding:7px 10px;">${a.note||''}</td></tr>`).join('');
+    const aR=ads.map(a=>`<tr class="ads-row"><td>${a.n}</td><td>${a.sp?f2(a.sp):'—'}</td><td>${a.re?fK(a.re):'—'}</td><td>${a.im?fN(a.im):'—'}</td><td>${a.cl?fN(a.cl):'—'}</td>${showC?`<td>${/WhatsApp/.test(a.n)&&a.r?fN(a.r):'—'}</td>`:''}${showK?`<td>${/Calls/.test(a.n)&&a.r?fN(a.r):'—'}</td>`:''}${showP?`<td>${v.id==='gym'?(a.r?fN(a.r):'—'):(a.pv?fN(a.pv):(a.cl?fN(a.cl):'—'))}</td>`:''}<td style="text-align:left;white-space:normal;padding:7px 10px;">${a.note||''}</td></tr>`).join('');
     return[main,aR];
   }).join('');
   return`<div>
@@ -1502,7 +1503,7 @@ function renderPerf(){
       <table class="dt">
         <thead><tr><th style="text-align:left;min-width:130px;">Venue</th><th>Spent</th><th>Reach</th><th>Impressions</th><th>Link Clicks</th>${showC?'<th>Conv. Started</th>':''}${showK?'<th>Calls</th>':''}${showP?'<th>Profile Visits</th>':''}<th class="thc"></th></tr></thead>
         <tbody>${trows}</tbody>
-        <tfoot><tr><td>TOTALS</td><td>${tS?f2(tS):'—'}</td><td>${tR?fK(tR):'—'}</td><td>${tI?fK(tI):'—'}</td><td>${tCl?fN(tCl):'—'}</td>${showC?`<td>${fN(tConv)}</td>`:''}${showK?`<td>${fN(tCalls)}</td>`:''}${showP?`<td>${fN(tProf)}</td>`:''}<td></td></tr></tfoot>
+        <tfoot><tr><td>TOTALS</td><td>${tS?f2(tS):'—'}</td><td>${tR?fK(tR):'—'}</td><td>${tI?fK(tI):'—'}</td><td>${tCl?fN(tCl):'—'}</td>${showC?`<td>${fN(tConv)}</td>`:''}${showK?`<td>${fN(tCalls)}</td>`:''}${showP?`<td>${fN(tPVshown)}</td>`:''}<td></td></tr></tfoot>
       </table>
     </div>
     <div class="footer"><span>Period: ${sLbl()}</span><span>⚡ Addmind Beirut — Meta Ads</span></div>
