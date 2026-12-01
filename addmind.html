@@ -1512,7 +1512,7 @@ const CAL=[
 // helpers
 const fN=n=>(!n)?'—':Number(n).toLocaleString('en-US');
 const fK=n=>(!n)?'—':n>=1000?(n/1000).toFixed(1)+'K':String(n);
-const f$=(n,d=0)=>(!n)?'—':'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const f$=(n,d=0)=>(!n)?'—':'$'+Number(d?n:Math.floor(n)).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const f2=n=>(!n)?'—':'$'+Number(n).toFixed(2);
 const pct=(a,b)=>(!b||b===0)?null:((a-b)/b*100);
 function chip(c,p,inv=false){const d=pct(c,p);if(d===null||(!c&&!p))return'<span class="chip neu">—</span>';const pos=inv?d<0:d>0;return`<span class="chip ${pos?'up':'dn'}">${d>0?'▲':'▼'} ${Math.abs(d).toFixed(1)}%</span>`;}
