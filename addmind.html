@@ -1801,19 +1801,7 @@ function renderVenue(id){
     o+=`<tr><td style="text-align:left;padding-left:22px;">${x.n}</td><td style="text-align:left;">${qFmt(x.q)}</td>${ext}</tr>`;});return o;};
   const qSec=qHas?`<div class="sec"><h2>Ad Quality</h2><span class="secn">${sLbl()}</span></div>
     <div class="panel" style="padding:0;overflow:hidden;margin-bottom:18px;">${qRows.length?`<table class="dt"><thead><tr><th style="text-align:left;">Ad</th><th style="text-align:left;">Quality Ranking</th>${qExt?`<th>Spent</th><th>Impressions</th><th>Link Clicks</th><th>CTR</th><th>CPC</th><th>CPM</th>`:'<th>Impressions</th>'}<th>${(['Calls','Profile Visits'].includes(rt)?rt:'Results')}</th></tr></thead>
-    <tbody>${qGroupRows()}</tbody></table>
-    <div class="qleg"><div class="qlh">How to read the ranking</div>
-      <div class="qlr"><b>Above Average</b><span>Scored in the top 45% of ads.</span></div>
-      <div class="qlr"><b>Average</b><span>Scored between the 35th and 55th percentile.</span></div>
-      <div class="qlr"><b>Below Average (Bottom 35% of ads)</b><span>Performing worse than the majority of competing ads.</span></div>
-      <div class="qlr"><b>Below Average (Bottom 20% of ads)</b><span>Significant negative user feedback or low-quality attributes detected.</span></div>
-      <div class="qlr"><b>Below Average (Bottom 10% of ads)</b><span>Severe creative or post-click issues causing high user dissatisfaction.</span></div>
-      <div class="qlh" style="margin-top:14px;">Why an ad can rank Below Average</div>
-      <div class="qlr"><b>Negative feedback</b><span>People hide the ad, report it, or choose “I don’t want to see this”. This is what drives the Bottom 20% and Bottom 10% rankings.</span></div>
-      <div class="qlr"><b>Strong competition</b><span>Other ads for the same audience are simply rated better, since the ranking is relative.</span></div>
-      <div class="qlh" style="margin-top:14px;">Why some ads show “—”</div>
-      <div class="qlp">Quality ranking compares each ad with other ads competing for the same audience, using Meta's own data. Meta only shows a ranking once an ad has gathered enough delivery in the selected period (a minimum of 500 impressions) and has enough comparable ads to be measured against. Ads with low delivery, or whose audience has too few comparable ads, are left unranked. Meta does not publish the exact reason for each ad, so “—” means no ranking was provided, not that the ad performed badly.</div>
-    </div></div>`:'<div class="qnote" style="border-top:none;">No quality ranking data available for this period.</div>'}</div>${qCr?`<div class="sec"><h2>Creative Approach</h2><span class="secn">${sLbl()}</span></div><div class="panel" style="padding:16px 18px;margin-bottom:18px;"><div class="qlp">${qCr}</div></div>`:''}`:'';
+    <tbody>${qGroupRows()}</tbody></table></div>`:'<div class="qnote" style="border-top:none;">No quality ranking data available for this period.</div>'}</div>`:'';
   // DEMOGRAPHICS (age & gender, from Meta breakdowns)
   const dHas=WK.some(w=>w.v[id]?.dm);
   const dWks=selWKs.filter(w=>w.v[id]?.dm);
