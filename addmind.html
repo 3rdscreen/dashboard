@@ -1654,7 +1654,7 @@ function renderPerf(){
   }).join('');
   return`<div>
     <div class="kg" style="grid-template-columns:repeat(7,1fr);">
-      <div class="kc"><div class="kl">Amount Spent</div><div class="kv">${tS?f$(tS,0):'—'}</div><div class="ks">${sLbl()}</div></div>
+      <div class="kc"><div class="kl">Amount Spent</div><div class="kv">${tS?f$(tS,2):'—'}</div><div class="ks">${sLbl()}</div></div>
       <div class="kc"><div class="kl">Reach</div><div class="kv ${!tR?'na':''}">${tR?fK(tR):'—'}</div><div class="ks">Unique accounts</div></div>
       <div class="kc"><div class="kl">Impressions</div><div class="kv ${!tI?'na':''}">${tI?fK(tI):'—'}</div><div class="ks">Total ad views</div></div>
       <div class="kc"><div class="kl">Link Clicks</div><div class="kv ${!tCl?'na':''}">${tCl?fN(tCl):'—'}</div><div class="ks">All venues</div></div>
