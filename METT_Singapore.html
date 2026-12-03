@@ -104,6 +104,7 @@
 
   .cal-footer { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 14px; }
   .cal-m-head { display: none; }
+  .cal-next-m { visibility: hidden; }
   .cal-selected { font-size: 12px; color: var(--ink-3); }
   .cal-selected strong { color: var(--ink); font-weight: 600; }
   .cal-actions { display: flex; gap: 8px; }
@@ -348,6 +349,9 @@
     .cal-dow { font-size: 10px; padding: 6px 0 4px; }
     .cal-day { aspect-ratio: auto; height: 40px; font-size: 13px; border-radius: 4px; }
     .cal-footer { position: sticky; bottom: 0; background: var(--surface); margin-top: 10px; padding: 12px 0 14px; box-shadow: 0 -5px 16px rgba(14, 35, 64, 0.07); }
+    /* Single-month calendar on mobile */
+    .cal-months .cal-month:nth-child(2) { display: none; }
+    .cal-next-m { visibility: visible; }
 
     .filter-indicator { font-size: 10px; margin-bottom: 14px; }
     .tab { padding: 12px 14px; font-size: 10px; letter-spacing: 1.2px; }
@@ -487,7 +491,7 @@
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3l-4 4 4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
               <span class="cal-title" id="cal-title-left">March 2026</span>
-              <span style="width: 24px;"></span>
+              <button class="cal-arrow cal-next-m" type="button" id="cal-next-m" aria-label="Next month"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             </div>
             <div class="cal-grid" id="cal-grid-left"></div>
           </div>
@@ -2309,6 +2313,14 @@
     document.getElementById('cal-cancel').addEventListener('click', function() { closePicker(); });
     var _calCloseM = document.getElementById('cal-close-m');
     if (_calCloseM) _calCloseM.addEventListener('click', function() { closePicker(); });
+    var _calNextM = document.getElementById('cal-next-m');
+    if (_calNextM) _calNextM.addEventListener('click', function() {
+      var viewYM = state.viewMonth.getFullYear() * 12 + state.viewMonth.getMonth();
+      var endYM = _dataEnd.getFullYear() * 12 + _dataEnd.getMonth();
+      if (viewYM >= endYM) return; // single-month mobile: advance up to last data month
+      state.viewMonth = new Date(state.viewMonth.getFullYear(), state.viewMonth.getMonth() + 1, 1);
+      renderCalendar();
+    });
     document.getElementById('cal-apply').addEventListener('click', commitDates);
 
     // Compare toggle + mode chips
