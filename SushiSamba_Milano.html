@@ -642,7 +642,7 @@
         if(!em){ em=R.filter(function(x){ return mv(x)!=null; }).map(function(x){ return {x:x,o:ov(x)}; })
           .sort(function(p,q){ return q.o-p.o || (q.x.until>p.x.until?1:-1); })[0]; em=em&&em.o>0?em.x:null; }
         if(!em) return card("Reach","—",(tr?"TikTok "+int(tr)+" · ":"")+"no Meta reach exported for these dates");
-        var mr=mv(em), vtag=(venue!=="all"&&!(em.meta&&em.meta[venue]!=null))?" · both venues":((venue!=="all"&&em.meta.est&&em.meta.est.indexOf(venue)>=0)?" (est.)":"");
+        var mr=mv(em), vtag=(venue!=="all"&&!(em.meta&&em.meta[venue]!=null))?" · both venues":"";
         if(exact) return card("Reach",int(mr+tr),["Meta "+int(mr)+vtag, tr?"TikTok "+int(tr):""].filter(Boolean).join(" · "));
         return card("Meta reach",int(mr),esc(rangeLabel(em.since,em.until))+vtag); })()+
       card("Clicks",int(k),"CTR "+pct(ctr)+" · Meta link clicks")+
