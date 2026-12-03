@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="WHITE Abu Dhabi — paid media performance, Meta Ads.">
+<meta name="description" content="WHITE Abu Dhabi — paid media performance.">
 <style>
   *,*::before,*::after{box-sizing:border-box;}
   html{-webkit-text-size-adjust:100%;}
@@ -355,17 +355,17 @@
   </div>
 
   </div>
-  <div class="slabel"><span class="txt">Performance Overview — All Platforms</span><span class="rule"></span></div>
-  <p class="metaline" id="metaline">Combined results across <span class="pdot"></span> Meta · all figures in USD</p>
+  <div class="slabel"><span class="txt">Performance Overview</span><span class="rule"></span></div>
+  <p class="metaline" id="metaline">All figures in USD</p>
   <div class="kpi" id="kpi"></div>
 
-  <div class="slabel"><span class="txt">Platform Breakdown</span><span class="rule"></span></div>
-  <div class="tablewrap" id="platformBox"></div>
+  <div id="platformWrap" hidden><div class="slabel"><span class="txt">Platform Breakdown</span><span class="rule"></span></div>
+  <div class="tablewrap" id="platformBox"></div></div>
 
   <div class="slabel"><span class="txt">Objective Breakdown</span><span class="rule"></span></div>
   <div class="tablewrap" id="objectiveBox"></div>
 
-  <div class="slabel"><span class="bulb"></span><span class="txt">Meta Ads — Campaign &amp; Ad Set Breakdown</span><span class="rule"></span></div>
+  <div class="slabel"><span class="txt">Campaign &amp; Ad Set Breakdown</span><span class="rule"></span></div>
   <div id="campaignBox"></div>
 
   <div id="googleWrap" hidden>
@@ -380,7 +380,7 @@
 
   <footer>
     <span>Prepared by <b>3rdScreen Digital</b> · connect · engage · convert</span>
-    <span id="stamp">WHITE Abu Dhabi · Meta</span>
+    <span id="stamp">WHITE Abu Dhabi</span>
   </footer>
 </div>
 
@@ -987,18 +987,18 @@
     var pRoas=m(prev,function(x){ return x.tixSpend?x.revenue/x.tixSpend:0; });
 
     document.getElementById("kpi").innerHTML=
-      card("Total spend",money(bSpend),pl,deltaChip(bSpend,m(pb,function(x){return x.spend;}),false))+
-      card("Impressions",int(bImpr),pl,deltaChip(bImpr,m(pb,function(x){return x.impressions;}),false))+
-      card("Reach",int(t.reach),"Meta only",deltaChip(t.reach,m(prev,function(x){return x.reach;}),false))+
+      card("Total spend",money(bSpend),"all campaigns",deltaChip(bSpend,m(pb,function(x){return x.spend;}),false))+
+      card("Impressions",int(bImpr),"ads served",deltaChip(bImpr,m(pb,function(x){return x.impressions;}),false))+
+      card("Reach",int(t.reach),"summed across campaigns",deltaChip(t.reach,m(prev,function(x){return x.reach;}),false))+
       card("Clicks",int(bClicks),"CTR "+pct(ctr),deltaChip(bClicks,m(pb,function(x){return x.clicks;}),false))+
-      card("Purchases",int(t.tickets),t.tickets?money(cpTicket)+" per purchase · Meta":"no purchases in period",deltaChip(t.tickets,m(prev,function(x){return x.tickets;}),false))+
+      card("Purchases",int(t.tickets),t.tickets?money(cpTicket)+" per purchase":"no purchases in period",deltaChip(t.tickets,m(prev,function(x){return x.tickets;}),false))+
       card("Purchase value",money(t.revenue,0),"website purchase conversion value",deltaChip(t.revenue,m(prev,function(x){return x.revenue;}),false))+
-      card("Messages started",int(t.convos),t.convos?money(cpConvo)+" per conversation · Meta":"no conversations",deltaChip(t.convos,m(prev,function(x){return x.convos;}),false))+
+      card("Messages started",int(t.convos),t.convos?money(cpConvo)+" per conversation":"no conversations",deltaChip(t.convos,m(prev,function(x){return x.convos;}),false))+
       card("ROAS",(roas?roas.toFixed(2)+"×":"—"),"purchase value ÷ sales spend",deltaChip(roas,pRoas,false))+
       card("Cost / purchase",t.tickets?money(cpTicket):"—","sales spend ÷ purchases",deltaChip(cpTicket,pCpTicket,true))+
       card("Cost / conversation",t.convos?money(cpConvo):"—","WhatsApp spend ÷ convos",deltaChip(cpConvo,pCpConvo,true))+
       card("Blended CPC",money(cpc),g.live?"per click · Meta + Google":"per click",deltaChip(cpc,pCpc,true))+
-      card("Blended CPM",money(cpm),"per 1k impr. · "+pl,deltaChip(cpm,pCpm,true))+
+      card("Blended CPM",money(cpm),"per 1k impressions",deltaChip(cpm,pCpm,true))+
       (tk.fspend>0?card("TikTok follows",int(tk.follows),money(tk.fspend/(tk.follows||1))+" per follow · TikTok",deltaChip(tk.follows,prev?ptk.follows:null,false)):"");
   }
 
@@ -1426,7 +1426,7 @@
     document.getElementById("periodLabel").textContent=rangeLabel(a,b);
     var _ph=document.getElementById("periodHead"); if(_ph) _ph.textContent=headLabel(a,b);
     document.getElementById("subtitle").textContent="Nightclub & events · Abu Dhabi, UAE";
-    document.getElementById("stamp").textContent="WHITE Abu Dhabi · Meta · "+headLabel(a,b);
+    document.getElementById("stamp").textContent="WHITE Abu Dhabi · "+headLabel(a,b);
     setMetaLine(compare.on&&compare.prev?{prev:compare.prev}:null);
   }
 
@@ -1448,8 +1448,7 @@
     }
     if(d.empty){
       document.getElementById("kpi").innerHTML="";
-      document.getElementById("platformBox").innerHTML='<div class="state"><strong>No WHITE Abu Dhabi delivery in this range</strong>Nothing was spent between '+esc(rangeLabel(range.since,range.until))+'.</div>';
-      document.getElementById("objectiveBox").innerHTML="";
+      document.getElementById("objectiveBox").innerHTML='<div class="state"><strong>No WHITE Abu Dhabi delivery in this range</strong>Nothing was spent between '+esc(rangeLabel(range.since,range.until))+'.</div>';
       document.getElementById("campaignBox").innerHTML="";
       renderGoogle(gNow);
       renderTikTok(tikFor(range.since,range.until));
@@ -1474,8 +1473,7 @@
     var el=document.getElementById("metaline");
     if(!el) return;
     var g=googFor(range.since,range.until);
-    el.innerHTML='Combined results across <span class="pdot"></span> Meta'+
-      (g.live?(tikFor(range.since,range.until).live?',':' and')+' <span class="gdot"></span> Google':'')+(tikFor(range.since,range.until).live?' and <span class="tdot"></span> TikTok':'')+' · '+
+    el.innerHTML=
       esc(rangeLabel(range.since,range.until))+' · all figures in '+CURCODE+
       (cp?' · compared with '+esc(rangeLabel(cp.prev[0],cp.prev[1])):'')+
       (warn?' · no comparison — '+esc(warn):'');
