@@ -255,7 +255,7 @@ var BND={};
 function bounds(c){
   if(BND[c.id])return BND[c.id];
   var rs=S.cd[c.id]||[],lo=1e9,hi=-1;
-  rs.forEach(function(r){if(r[0]<lo)lo=r[0];if(r[0]>hi)hi=r[0]});
+  rs.forEach(function(r){if(r[2]>0){if(r[0]<lo)lo=r[0];if(r[0]>hi)hi=r[0]}});
   if(hi<0){lo=d2i(c.start);hi=d2i(S.until)}
   return BND[c.id]={lo:i2d(lo),hi:i2d(hi)};
 }
