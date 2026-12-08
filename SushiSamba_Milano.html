@@ -1025,7 +1025,7 @@
       o.innerHTML='<img alt="" src="'+t.getAttribute("src")+'">'; o.addEventListener("click",function(){ o.remove(); }); document.body.appendChild(o); }
   });
   function init(){
-    var r=QUICK.filter(function(q){ return q.id==="l7"; })[0].r(); setPeriod(r[0],r[1]); /* opens on last 7 days (Andrew, 4 Nov) */
+    var lw=SRWEEKS[SRWEEKS.length-1], r=(lw&&lw[1]===DATA.until)?lw:QUICK.filter(function(q){ return q.id==="l7"; })[0].r(); setPeriod(r[0],r[1]); /* opens on the latest full SevenRooms week Wed–Tue (Andrew, 8 Dec); last 7 days if that week is not complete */
     document.getElementById("dbStart").addEventListener("click",function(){ focus=0; paintCal(); });
     document.getElementById("dbEnd").addEventListener("click",function(){ focus=1; paintCal(); });
     document.getElementById("periodBtn").addEventListener("click",function(e){ e.stopPropagation(); openCal(document.getElementById("calPop").hidden); });
