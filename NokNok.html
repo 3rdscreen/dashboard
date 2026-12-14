@@ -1562,9 +1562,10 @@ function renderOverview(start,end){
   // Google (from GOOGLE_DAILY)
   let gSpend=0,gInst=0,gInstSpend=0;
   for(const dt in GOOGLE_DAILY){if(inR(dt)){const g=GOOGLE_DAILY[dt];const gpm=g.a[0]+g.i[0];const gv=g.v?g.v[0]:0;gInstSpend+=gpm;gSpend+=gpm+gv;gInst+=g.a[3]+g.i[3];if(gpm+gv>0)gDays++;}}
-  // TikTok (from TIKTOK_DAILY)
-  let tSpend=0,tInst=0;
+  // TikTok (from TIKTOK_DAILY; purchases from TKPLAT per-OS index 7)
+  let tSpend=0,tInst=0,tPurch=0;
   for(const dt in TIKTOK_DAILY){if(inR(dt)){const t=TIKTOK_DAILY[dt];tSpend+=t.spend;tInst+=t.inst;if(t.spend>0)tDays++;}}
+  if(typeof TKPLAT!=='undefined'){for(const dt in TKPLAT){if(inR(dt)){const k=TKPLAT[dt];tPurch+=((k.a&&k.a[7])||0)+((k.i&&k.i[7])||0);}}}
   // Apple Search Ads: only a July monthly total is available (no daily data), so prorate by the
   // number of days the selected window overlaps Jul 1-31, 2026. Exact when the window contains July.
   const _ap=appleAgg(start,end); const aSpend=_ap.spend, aInst=_ap.inst;
@@ -1579,12 +1580,12 @@ function renderOverview(start,end){
   const D=c=>'<span class="dot" style="width:9px;height:9px;border-radius:50%;background:'+c+'"></span>';
   const shr=(p,t)=> t>0? 100*p/t:0;
   function rows(list,tot,fmtv){return list.map(function(r){const pct=shr(r[2],tot);return '<div class="sharerow"><div class="lbl">'+D(r[1])+r[0]+'</div><div class="sharebar"><i style="width:'+pct.toFixed(1)+'%;background:'+r[1]+'"></i></div><div class="val">'+fmtv(r[2])+' &middot; '+pct.toFixed(1)+'%</div></div>';}).join('');}
-  var fdSpend=0,fdInst=0,fdInstSpend=0,fdBudget=0;
+  var fdSpend=0,fdInst=0,fdInstSpend=0,fdBudget=0,fdPurch=0;
   if(typeof FD_DAILY!=='undefined' && FD_DAILY.campaigns){
     var _fdDay={};
     Object.keys(FD_DAILY.campaigns).forEach(function(nm){
       var days=FD_DAILY.campaigns[nm];
-      Object.keys(days).forEach(function(dt){ if(dt<start||dt>end) return; var r=days[dt]; fdSpend+=r[2]; _fdDay[dt]=(_fdDay[dt]||0)+r[2]; if(nm.indexOf('Sales')<0){ fdInst+=r[4]; fdInstSpend+=r[2]; } });
+      Object.keys(days).forEach(function(dt){ if(dt<start||dt>end) return; var r=days[dt]; fdSpend+=r[2]; _fdDay[dt]=(_fdDay[dt]||0)+r[2]; if(nm.indexOf('Sales')<0){ fdInst+=r[4]; fdInstSpend+=r[2]; } else { fdPurch+=r[4]; } });
     });
     var _fk=Object.keys(_fdDay).sort(); if(_fk.length) fdBudget=Math.round(_fdDay[_fk[_fk.length-1]]);
   }
@@ -1600,7 +1601,7 @@ function renderOverview(start,end){
     '<div class="kpi"><div class="k">App Installs</div><div class="v">'+n0(totInstX)+'</div><div class="s">All platforms</div></div>'+
     '<div class="kpi"><div class="k">Blended CPI</div><div class="v">'+blended+'</div><div class="s">Install spend &divide; installs</div></div>'+
     '<div class="kpi"><div class="k">Registrations</div><div class="v">'+n0(mRegs)+'</div><div class="s">Meta (tracked)</div></div>'+
-    '<div class="kpi"><div class="k">Purchases</div><div class="v">'+n0(mPurch)+'</div><div class="s">Meta (tracked)</div></div>'+
+    '<div class="kpi"><div class="k">Purchases</div><div class="v">'+n0(mPurch+fdPurch+tPurch)+'</div><div class="s">All platforms (tracked)</div></div>'+
     '<div class="kpi"><div class="k">FTB</div><div class="v">'+n0(_ftbWin((typeof GR_FTB_DAILY!=='undefined'?GR_FTB_DAILY:{}),start,end))+'</div><div class="s">Mixpanel (tracked)</div></div>'+
   '</div>'+
   '<div class="card" style="padding:20px 22px;margin-bottom:22px"><div style="font-weight:700;color:var(--navy);margin-bottom:4px">Platform breakdown</div>'+
