@@ -607,8 +607,8 @@
         stat("CPC",money(cpc),"per click")+
         stat("Reservations",int(c.res),"SevenRooms successful checkout")+
         stat("Cost / conversion",c.conv?money(c.spend/c.conv):"—","spend ÷ "+int(c.conv)+" conversions")+
-        (c.srm?stat("Directions",int(c.srm),money(c.spend/c.srm)+" each"):"")+
-        (c.call?stat("Click to call",int(c.call),money(c.spend/c.call)+" each"):"");
+        stat("Directions",int(c.srm),c.srm?money(c.spend/c.srm)+" each":"none recorded")+
+        stat("Click to call",int(c.call),c.call?money(c.spend/c.call)+" each":"none recorded");
       var kw="";
       if(c.key==="sem"&&KEYWORDS&&KEYWORDS.length){
         var krows=KEYWORDS.slice().sort(function(x,y){ return (y.res-x.res)||(y.srm-x.srm); })
@@ -1437,6 +1437,7 @@
   var QUICK=[
     {id:"mtd",label:"Month to date",r:function(){ return [clamp(SNAP.until.slice(0,8)+"01"),SNAP.until]; }},
     {id:"today",label:"Today",r:function(){ return [SNAP.until,SNAP.until]; }},
+    {id:"lw",label:"Last week",r:function(){ var u=fromIso(SNAP.until); var dow=(u.getUTCDay()+6)%7; var mon=shift(u,-dow-7); return [clamp(iso(mon)),clamp(iso(shift(mon,6)))]; }},
     {id:"l7",label:"Last 7 days",r:function(){ return [clamp(iso(shift(fromIso(SNAP.until),-6))),SNAP.until]; }},
     {id:"l14",label:"Last 14 days",r:function(){ return [clamp(iso(shift(fromIso(SNAP.until),-13))),SNAP.until]; }},
     {id:"l30",label:"Last 30 days",r:function(){ return [clamp(iso(shift(fromIso(SNAP.until),-29))),SNAP.until]; }},
@@ -1661,7 +1662,9 @@
   }
 
   function init(){
-    var start=QUICK[0].r();
+    var hq=(location.hash||"").replace(/^#/,"").toLowerCase(); if(hq==="lastweek") hq="lw";
+    var qp=QUICK.filter(function(q){ return q.id===hq; })[0];
+    var start=(qp||QUICK[0]).r();
     setPeriod(start[0],start[1]);
 
     document.getElementById("dbStart").addEventListener("click",function(){ focus=0; paintCal(); });
